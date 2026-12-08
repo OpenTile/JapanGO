@@ -62,14 +62,10 @@ struct LoginView: View {
                         .foregroundStyle(.white.opacity(0.5))
 
                     HStack(spacing: 4) {
-                        if let privacyURL = URL(string: "https://yoursite.com/privacy") {
-                            Link("Privacy Policy", destination: privacyURL)
-                        }
+                        Link("Privacy Policy", destination: LegalLinks.privacyPolicy)
                         Text("and")
                             .foregroundStyle(.white.opacity(0.5))
-                        if let termsURL = URL(string: "https://yoursite.com/terms") {
-                            Link("Terms of Use", destination: termsURL)
-                        }
+                        Link("Terms of Use", destination: LegalLinks.termsOfUse)
                     }
                     .font(.system(size: 11))
                 }

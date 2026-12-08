@@ -13,8 +13,12 @@ import Kingfisher
 struct ProfileView: View {
 
     @State private var showLogoutAlert: Bool = false
+    @State private var showDeleteAccountAlert: Bool = false
+    @State private var showDeleteAccountError: Bool = false
+    @State private var deleteAccountErrorMessage: String = ""
     @Binding var path: NavigationPath
     @EnvironmentObject var authViewModel: AuthViewModel
+    @EnvironmentObject var favoriteViewModel: FavoriteViewModel
 
     var body: some View {
 
@@ -26,11 +30,7 @@ struct ProfileView: View {
 
                 List {
                     avatarSection
-                    statisticsSection
-                    achievementsSection
-                    settingsSection
-                    toolsSection
-                    aboutSection
+                    accountSection
                     logOutSection
                 }
                 .padding(.bottom, 70)
@@ -39,6 +39,11 @@ struct ProfileView: View {
                 .navigationBarTitleDisplayMode(.large)
             }
             .background(.blackJG)
+            .alert("Не удалось удалить аккаунт", isPresented: $showDeleteAccountError) {
+                Button("OK", role: .cancel) {}
+            } message: {
+                Text(deleteAccountErrorMessage)
+            }
         }
     }
 }
@@ -72,98 +77,40 @@ private extension ProfileView {
         .listRowBackground(Color.blackGrayJG)
     }
 
-    // MARK: Statistics (disabled)
+    // MARK: Account
 
-    var statisticsSection: some View {
+    var accountSection: some View {
         Section {
-            HStack {
-                statisticItem(value: "0", title: "Saved places")
-                Divider()
-                statisticItem(value: "0 / 47", title: "Prefectures")
-                Divider()
-                statisticItem(value: "0", title: "Visited")
-            }
-            .padding(.vertical, 8)
-        } header: {
-            comingSoonHeader("Statistics")
-        }
-        .opacity(0.45)
-        .listRowBackground(Color.blackGrayJG)
-    }
-
-    // MARK: Achievements (disabled)
-
-    var achievementsSection: some View {
-        Section {
-            HStack {
-                achievementItem(icon: "star", title: "First visit")
-                achievementItem(icon: "checkmark.circle", title: "5 temples")
-                achievementItem(icon: "bell", title: "Explorer")
-                achievementItem(icon: "heart", title: "10 favorites")
-            }
-            .padding(.vertical, 8)
-        } header: {
-            comingSoonHeader("Achievements")
-        }
-        .opacity(0.45)
-        .listRowBackground(Color.blackGrayJG)
-    }
-
-    // MARK: Settings
-
-    var settingsSection: some View {
-        Section {
-            NavigationLink {
-                // TODO: - LanguageSettingsView()
+            Button(role: .destructive) {
+                showDeleteAccountAlert = true
             } label: {
-                profileRow(icon: "globe", iconColor: .blue, title: "Language", detail: "English")
-            }
+                HStack {
+                    if authViewModel.isDeletingAccount {
+                        ProgressView()
+                    } else {
+                        Image(systemName: "trash")
+                            .frame(width: 24)
+                    }
 
-            NavigationLink {
-                // TODO: - AppearanceSettingsView()
-            } label: {
-                profileRow(icon: "paintbrush", iconColor: .purple, title: "Appearance", detail: "System")
+                    Text(authViewModel.isDeletingAccount ? "Удаление..." : "Удалить аккаунт")
+                }
+            }
+            .disabled(authViewModel.isDeletingAccount)
+            .alert("Удалить аккаунт JapanGO?", isPresented: $showDeleteAccountAlert) {
+                Button("Отмена", role: .cancel) {}
+                Button("Удалить", role: .destructive) {
+                    Task {
+                        await deleteAccount()
+                    }
+                }
+            } message: {
+                Text("Избранное будет удалено с сервера, затем аккаунт будет удалён из Firebase. Это действие нельзя отменить.")
             }
         } header: {
-            Text("Settings")
+            Text("Account")
                 .foregroundStyle(.white)
                 .font(.system(size: 14, weight: .semibold))
         }
-        .listRowBackground(Color.blackGrayJG)
-    }
-
-    // MARK: Tools
-
-    var toolsSection: some View {
-        Section {
-            NavigationLink {
-                Text("Currency Converter") // TODO: - CurrencyConverterView
-            } label: {
-                profileRow(icon: "yensign", iconColor: .orange, title: "Currency converter")
-            }
-        } header: {
-            Text("Tools")
-                .foregroundStyle(.white)
-                .font(.system(size: 14, weight: .semibold))
-        }
-        .listRowBackground(Color.blackGrayJG)
-    }
-
-    // MARK: About
-
-    var aboutSection: some View {
-        Section {
-            NavigationLink {
-                Text("About App") // TODO: - AboutAppView
-            } label: {
-                profileRow(icon: "info.circle", iconColor: .gray, title: "About app")
-            }
-        }
-        header: {
-              Text("About")
-                  .foregroundStyle(.white)
-                  .font(.system(size: 14, weight: .semibold))
-          }
         .listRowBackground(Color.blackGrayJG)
     }
 
@@ -172,7 +119,6 @@ private extension ProfileView {
     var logOutSection: some View {
         Section {
             Button(role: .destructive) {
-                // TODO: - Log out action
                 showLogoutAlert = true
             } label: {
                 Text("Выйти")
@@ -189,6 +135,21 @@ private extension ProfileView {
             }
         }
         .listRowBackground(Color.blackGrayJG)
+    }
+
+    func deleteAccount() async {
+        var favoritesCleared = false
+        do {
+            try await authViewModel.deleteAccount {
+                try await favoriteViewModel.removeAllFavorites()
+                favoritesCleared = true
+            }
+        } catch {
+            deleteAccountErrorMessage = favoritesCleared
+                ? "Избранное удалено, но Firebase не подтвердил удаление аккаунта. Попробуйте выйти, войти снова и повторить удаление."
+                : "Не удалось очистить избранное. Проверьте подключение и повторите попытку."
+            showDeleteAccountError = true
+        }
     }
 }
 
@@ -219,50 +180,6 @@ private extension ProfileView {
         }
     }
 
-    func statisticItem(value: String, title: String) -> some View {
-        VStack(spacing: 2) {
-            Text(value)
-                .foregroundStyle(.white)
-                .font(.system(size: 20, weight: .medium))
-
-            Text(title)
-                .font(.system(size: 11))
-                .foregroundStyle(.white)
-        }
-        .frame(maxWidth: .infinity)
-    }
-
-    func achievementItem(icon: String, title: String) -> some View {
-        VStack(spacing: 6) {
-            Image(systemName: icon)
-                .font(.system(size: 18))
-                .foregroundStyle(Color.creamJG)
-                .frame(width: 44, height: 44)
-                .background(Color.blackJG)
-                .clipShape(Circle())
-
-            Text(title)
-                .foregroundStyle(.white)
-                .font(.system(size: 10))
-        }
-        .frame(maxWidth: .infinity)
-    }
-
-    func comingSoonHeader(_ title: String) -> some View {
-        HStack(spacing: 6) {
-            Text(title)
-                .foregroundStyle(.white)
-                .font(.system(size: 14, weight: .semibold))
-
-            Text("Coming soon")
-                .font(.system(size: 10, weight: .medium))
-                .foregroundStyle(.orange)
-                .padding(.horizontal, 6)
-                .padding(.vertical, 2)
-                .background(Color.orange.opacity(0.15))
-                .clipShape(Capsule())
-        }
-    }
 }
 
 // MARK: - Preview
@@ -272,5 +189,6 @@ private extension ProfileView {
     NavigationStack {
         ProfileView(path: $profilePath)
             .environmentObject(AuthViewModel())
+            .environmentObject(FavoriteViewModel(service: RemoteFavoriteService(userID: "preview")))
     }
 }

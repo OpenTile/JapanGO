@@ -1,5 +1,6 @@
 package com.japango.backend;
 
+import com.japango.backend.catalog.PlaceLookup;
 import org.junit.jupiter.api.Test;
 import org.junit.jupiter.params.ParameterizedTest;
 import org.junit.jupiter.params.provider.CsvSource;
@@ -16,6 +17,8 @@ import org.springframework.security.oauth2.jwt.Jwt;
 import org.springframework.security.oauth2.jwt.JwtDecoder;
 import org.springframework.test.context.DynamicPropertyRegistry;
 import org.springframework.test.context.DynamicPropertySource;
+import org.springframework.transaction.TransactionDefinition;
+import org.springframework.transaction.support.TransactionTemplate;
 import org.testcontainers.junit.jupiter.Container;
 import org.testcontainers.junit.jupiter.Testcontainers;
 import org.testcontainers.postgresql.PostgreSQLContainer;
@@ -28,6 +31,7 @@ import java.net.http.HttpClient;
 import java.net.http.HttpRequest;
 import java.net.http.HttpResponse;
 import java.time.Duration;
+import java.util.List;
 import java.util.Map;
 
 import static org.junit.jupiter.api.Assertions.assertEquals;
@@ -55,6 +59,12 @@ class JapanGoApiTest {
     @Autowired
     private JdbcTemplate jdbc;
 
+    @Autowired
+    private PlaceLookup places;
+
+    @Autowired
+    private TransactionTemplate transactions;
+
     @DynamicPropertySource
     static void configureDatabase(DynamicPropertyRegistry registry) {
         registry.add("spring.datasource.url", POSTGRES::getJdbcUrl);
@@ -77,7 +87,7 @@ class JapanGoApiTest {
 
     @Test
     void catalogReturnsNotFoundForAnUnknownPlace() throws Exception {
-        expectStatus(404, send("GET", "/places/no-such-place", null));
+        expectNotFound(send("GET", "/places/no-such-place", null), "Place not found");
     }
 
     @ParameterizedTest
@@ -121,9 +131,24 @@ class JapanGoApiTest {
     void commandsReturnNotFoundForAnUnknownPlaceOrFavorite() throws Exception {
         String token = tokenFor("missing-favorite-user");
 
-        expectStatus(404, send("PUT", FAVORITES + "/no-such-place", token));
-        expectStatus(404, updateNote(FAVORITES + "/1", token, "Arrive early"));
+        expectNotFound(send("PUT", FAVORITES + "/no-such-place", token), "Place not found");
+        expectNotFound(updateNote(FAVORITES + "/1", token, "Arrive early"), "Favorite not found");
         assertTrue(getFavorites(token).isEmpty());
+    }
+
+    @Test
+    void placeLookupPreventsAnExclusiveRowLockUntilTheTransactionEnds() {
+        var exclusiveLock = new TransactionTemplate(transactions.getTransactionManager());
+        exclusiveLock.setPropagationBehavior(TransactionDefinition.PROPAGATION_REQUIRES_NEW);
+        String query = "SELECT id FROM catalog_places WHERE id = ? FOR UPDATE SKIP LOCKED";
+
+        transactions.executeWithoutResult(status -> {
+            assertTrue(places.lockById("1"));
+            var availablePlaces = exclusiveLock.execute(other -> jdbc.queryForList(query, String.class, "1"));
+            assertEquals(List.of(), availablePlaces);
+        });
+
+        assertEquals(List.of("1"), exclusiveLock.execute(status -> jdbc.queryForList(query, String.class, "1")));
     }
 
     @Test
@@ -250,6 +275,14 @@ class JapanGoApiTest {
     private static HttpResponse<String> expectStatus(int status, HttpResponse<String> response) {
         assertEquals(status, response.statusCode(), response::body);
         return response;
+    }
+
+    private static void expectNotFound(HttpResponse<String> response, String detail) {
+        expectStatus(404, response);
+        assertTrue(response.headers().firstValue("Content-Type").orElse("").startsWith("application/problem+json"));
+        JsonNode problem = JSON.readTree(response.body());
+        assertEquals(404, problem.path("status").asInt());
+        assertEquals(detail, problem.path("detail").asString());
     }
 
     private static String tokenFor(String userId) {

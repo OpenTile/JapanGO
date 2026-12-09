@@ -8,7 +8,7 @@
 import Foundation
 
 final class RemotePlaceService: PlaceService {
-    private let placesURL: URL? = URL(string: "http://localhost:8080/places")
+    private let placesURL = Configuration.backendURL?.appending(component: "places")
 
     func getPlaces() async throws -> [Place] {
         guard let placesURL else { throw URLError(.badURL) }

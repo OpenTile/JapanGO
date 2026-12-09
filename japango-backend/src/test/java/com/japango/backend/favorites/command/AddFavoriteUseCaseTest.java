@@ -1,14 +1,14 @@
 package com.japango.backend.favorites.command;
 
 import com.japango.backend.catalog.PlaceLookup;
+import com.japango.backend.catalog.PlaceNotFoundException;
 import org.junit.jupiter.api.Test;
 
 import java.util.ArrayList;
 import java.util.List;
 
 import static org.junit.jupiter.api.Assertions.assertEquals;
-import static org.junit.jupiter.api.Assertions.assertFalse;
-import static org.junit.jupiter.api.Assertions.assertTrue;
+import static org.junit.jupiter.api.Assertions.assertThrows;
 import static org.junit.jupiter.api.Assertions.fail;
 
 class AddFavoriteUseCaseTest {
@@ -22,9 +22,7 @@ class AddFavoriteUseCaseTest {
 
         AddFavoriteUseCase useCase = new AddFavoriteUseCase(places, favorites);
 
-        boolean added = useCase.execute("test-user", "no-such-place");
-
-        assertFalse(added);
+        assertThrows(PlaceNotFoundException.class, () -> useCase.execute("test-user", "no-such-place"));
     }
 
     @Test
@@ -34,9 +32,7 @@ class AddFavoriteUseCaseTest {
         FavoriteAdder favorites = (userId, placeId) -> additions.add(List.of(userId, placeId));
         AddFavoriteUseCase useCase = new AddFavoriteUseCase(places, favorites);
 
-        boolean added = useCase.execute("test-user", "1");
-
-        assertTrue(added);
+        useCase.execute("test-user", "1");
         assertEquals(List.of(List.of("test-user", "1")), additions);
     }
 }

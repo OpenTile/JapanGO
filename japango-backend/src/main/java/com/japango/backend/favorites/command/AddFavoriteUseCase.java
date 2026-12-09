@@ -1,7 +1,9 @@
 package com.japango.backend.favorites.command;
 
 import com.japango.backend.catalog.PlaceLookup;
+import com.japango.backend.catalog.PlaceNotFoundException;
 import org.springframework.stereotype.Service;
+import org.springframework.transaction.annotation.Transactional;
 
 @Service
 public class AddFavoriteUseCase {
@@ -13,12 +15,12 @@ public class AddFavoriteUseCase {
         this.favorites = favorites;
     }
 
-    public boolean execute(String userId, String placeId) {
-        if (!places.existsById(placeId)) {
-            return false;
+    @Transactional
+    public void execute(String userId, String placeId) {
+        if (!places.lockById(placeId)) {
+            throw new PlaceNotFoundException();
         }
 
         favorites.add(userId, placeId);
-        return true;
     }
 }

@@ -16,13 +16,13 @@ public class FavoriteReadRepository implements FavoriteReader {
 
     public List<FavoritePlaceResponse> findByUserId(String userId) {
         String sql = """
-                SELECT catalog_places.*, favorite_places.note
+                SELECT %s, favorite_places.note
                 FROM public.favorite_places
                 JOIN public.catalog_places
                     ON favorite_places.place_id = catalog_places.id
                 WHERE favorite_places.user_id = ?
                 ORDER BY catalog_places.sort_order
-                """;
+                """.formatted(PlaceRowMapper.COLUMNS);
 
         return jdbc.query(sql, (row, rowNum) -> new FavoritePlaceResponse(
                 PlaceRowMapper.readPlace(row),

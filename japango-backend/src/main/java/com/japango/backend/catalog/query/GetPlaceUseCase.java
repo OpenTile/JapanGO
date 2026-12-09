@@ -1,5 +1,6 @@
 package com.japango.backend.catalog.query;
 
+import com.japango.backend.catalog.PlaceNotFoundException;
 import com.japango.backend.catalog.PlaceResponse;
 import org.springframework.stereotype.Service;
 
@@ -12,6 +13,6 @@ public class GetPlaceUseCase {
     }
 
     public PlaceResponse execute(String id) {
-        return reader.findById(id);
+        return reader.findById(id).orElseThrow(PlaceNotFoundException::new);
     }
 }

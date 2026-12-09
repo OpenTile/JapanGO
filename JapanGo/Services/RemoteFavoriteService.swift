@@ -10,7 +10,9 @@ final class RemoteFavoriteService {
         let note: String
     }
 
-    private let favoritesURL = URL(string: "http://localhost:8080/me/favorites")
+    private let favoritesURL = Configuration.backendURL?
+        .appending(component: "me")
+        .appending(component: "favorites")
     private let userID: String
 
     init(userID: String) {

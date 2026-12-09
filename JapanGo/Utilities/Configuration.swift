@@ -8,6 +8,7 @@
 import Foundation
 
 enum Configuration {
+    static let backendURL = URL(string: "https://130.193.59.83")
 
     private static let secrets: NSDictionary? = {
         guard let path = Bundle.main.path(forResource: "Secrets", ofType: "plist") else {

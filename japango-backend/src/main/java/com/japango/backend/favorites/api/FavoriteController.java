@@ -1,8 +1,8 @@
 package com.japango.backend.favorites.api;
 
-import java.security.Principal;
-
 import org.springframework.http.HttpStatus;
+import org.springframework.security.core.annotation.AuthenticationPrincipal;
+import org.springframework.security.oauth2.jwt.Jwt;
 import org.springframework.web.bind.annotation.PathVariable;
 import org.springframework.web.bind.annotation.PutMapping;
 import org.springframework.web.bind.annotation.GetMapping;
@@ -11,7 +11,6 @@ import org.springframework.web.bind.annotation.PatchMapping;
 import org.springframework.web.bind.annotation.RequestBody;
 import org.springframework.web.bind.annotation.ResponseStatus;
 import org.springframework.web.bind.annotation.RestController;
-import org.springframework.web.server.ResponseStatusException;
 
 import com.japango.backend.favorites.command.AddFavoriteUseCase;
 import com.japango.backend.favorites.command.RemoveAllFavoritesUseCase;
@@ -51,55 +50,31 @@ public class FavoriteController {
     public void updateNote(
             @PathVariable("placeId") String placeId,
             @Valid @RequestBody UpdateFavoriteNoteRequest request,
-            Principal user
+            @AuthenticationPrincipal Jwt jwt
     ) {
-        if (user == null) {
-            throw new ResponseStatusException(HttpStatus.UNAUTHORIZED);
-        }
-
-        if (!updateFavoriteNoteUseCase.execute(user.getName(), placeId, request.note())) {
-            throw new ResponseStatusException(HttpStatus.NOT_FOUND, "Favorite not found");
-        }
+        updateFavoriteNoteUseCase.execute(jwt.getSubject(), placeId, request.note());
     }
 
     @PutMapping("/me/favorites/{placeId}")
     @ResponseStatus(HttpStatus.NO_CONTENT)
-    public void add(@PathVariable("placeId") String placeId, Principal user) {
-        if (user == null) {
-            throw new ResponseStatusException(HttpStatus.UNAUTHORIZED);
-        }
-
-        if (!addFavoriteUseCase.execute(user.getName(), placeId)) {
-            throw new ResponseStatusException(HttpStatus.NOT_FOUND, "Place not found");
-        }
+    public void add(@PathVariable("placeId") String placeId, @AuthenticationPrincipal Jwt jwt) {
+        addFavoriteUseCase.execute(jwt.getSubject(), placeId);
     }
 
     @DeleteMapping("/me/favorites/{placeId}")
     @ResponseStatus(HttpStatus.NO_CONTENT)
-    public void remove(@PathVariable("placeId") String placeId, Principal user) {
-        if (user == null) {
-            throw new ResponseStatusException(HttpStatus.UNAUTHORIZED);
-        }
-
-        removeFavoriteUseCase.execute(user.getName(), placeId);
+    public void remove(@PathVariable("placeId") String placeId, @AuthenticationPrincipal Jwt jwt) {
+        removeFavoriteUseCase.execute(jwt.getSubject(), placeId);
     }
 
     @DeleteMapping("/me/favorites")
     @ResponseStatus(HttpStatus.NO_CONTENT)
-    public void removeAll(Principal user) {
-        if (user == null) {
-            throw new ResponseStatusException(HttpStatus.UNAUTHORIZED);
-        }
-
-        removeAllFavoritesUseCase.execute(user.getName());
+    public void removeAll(@AuthenticationPrincipal Jwt jwt) {
+        removeAllFavoritesUseCase.execute(jwt.getSubject());
     }
 
     @GetMapping("/me/favorites")
-    public List<FavoritePlaceResponse> getFavorites(Principal user) {
-        if (user == null) {
-            throw new ResponseStatusException(HttpStatus.UNAUTHORIZED);
-        }
-
-        return getFavoritesUseCase.execute(user.getName());
+    public List<FavoritePlaceResponse> getFavorites(@AuthenticationPrincipal Jwt jwt) {
+        return getFavoritesUseCase.execute(jwt.getSubject());
     }
 }

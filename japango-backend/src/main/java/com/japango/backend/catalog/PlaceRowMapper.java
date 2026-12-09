@@ -6,6 +6,14 @@ import java.sql.SQLException;
 import java.util.List;
 
 public final class PlaceRowMapper {
+    public static final String COLUMNS = """
+            id, name, name_jp, description_en, description_ru, category,
+            rating, latitude, longitude, address, address_jp, city, region,
+            image_urls, image_credit, image_source_url, price, hours,
+            closed_days, website, phone_number, nearest_station,
+            walk_from_station, tips_en, tips_ru, tags, season_recommendation
+            """.strip();
+
     private PlaceRowMapper() {}
 
     public static PlaceResponse readPlace(ResultSet row) throws SQLException {

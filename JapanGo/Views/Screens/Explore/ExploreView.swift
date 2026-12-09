@@ -61,20 +61,20 @@ struct ExploreView: View {
                 //Chips
                 ScrollView(.horizontal, showsIndicators: false) {
                     HStack {
-                        ForEach(exploreViewModel.categoryInfo) { category in
+                        ForEach(PlaceCategory.allCases, id: \.self) { category in
                             Button {
                                 withAnimation(.easeInOut(duration: 0.3)) {
-                                    if category.id == exploreViewModel.selectedCategory {
+                                    if category == exploreViewModel.selectedCategory {
                                         exploreViewModel.selectedCategory = nil
                                     } else {
-                                        exploreViewModel.selectedCategory = category.id
+                                        exploreViewModel.selectedCategory = category
                                     }
                                 }
                             } label: {
-                                Text(category.nameEN)
+                                Text(category.title)
                                     .foregroundStyle(.whiteJG)
                                     .padding(10)
-                                    .background(Capsule().fill(category.id == exploreViewModel.selectedCategory ? .redJG : .blackGrayJG))
+                                    .background(Capsule().fill(category == exploreViewModel.selectedCategory ? .redJG : .blackGrayJG))
                             }
                         }
                     }
@@ -101,12 +101,39 @@ struct ExploreView: View {
                 }
                 .padding(.horizontal, 20)
 
+                if exploreViewModel.isLoading {
+                    ProgressView("Loading places…")
+                        .tint(.whiteJG)
+                        .foregroundStyle(.whiteJG)
+                } else if let loadError = exploreViewModel.loadError {
+                    VStack(spacing: 8) {
+                        Text(loadError)
+                            .foregroundStyle(.whiteJG)
+
+                        Button("Try again") {
+                            Task { await exploreViewModel.fetchPlaces() }
+                        }
+                        .buttonStyle(.bordered)
+                        .tint(.whiteJG)
+                    }
+                    .padding(.horizontal, 20)
+                }
+
                 //PlaceScrollView
                 ScrollView(.horizontal, showsIndicators: false) {
                     HStack(spacing: 20) {
                         ForEach(exploreViewModel.previewPlaces) { place in
-                            PlaceCardView(url: place.imageURLs[0], placeName: place.name, placePrice: place.price, placeDescription: place.descriptionEN,cardWidth: 300, cardheight: 400, isFavorite: favoriteViewModel.isFavorite(id: place.id)) {
-                                favoriteViewModel.toggleFavorite(place: place)
+                            PlaceCardView(
+                                url: place.imageURLs[0],
+                                placeName: place.name,
+                                placePrice: place.price,
+                                placeDescription: place.descriptionEN,
+                                cardWidth: 300,
+                                cardheight: 400,
+                                isFavorite: favoriteViewModel.isFavorite(id: place.id),
+                                isFavoritePending: favoriteViewModel.isLoading || favoriteViewModel.pendingPlaceIDs.contains(place.id)
+                            ) {
+                                Task { await favoriteViewModel.toggleFavorite(place: place) }
                             }
                             .onTapGesture {
                                 path.append(Route.placeDetail(place))
@@ -136,7 +163,7 @@ struct ExploreView: View {
 }
 
 #Preview {
-    @Previewable @StateObject var favoriteViewModel = FavoriteViewModel(repository: CoreDataManager())
+    @Previewable @StateObject var favoriteViewModel = FavoriteViewModel(service: RemoteFavoriteService(userID: "preview"))
     @Previewable @StateObject var authViewModel = AuthViewModel()
     @Previewable @StateObject var exploreViewModel = ExploreViewModel(service: LocalPlaceService())
 

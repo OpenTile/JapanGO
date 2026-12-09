@@ -13,7 +13,7 @@ struct PlaceData: Decodable {
     let places: [Place]
 }
 
-enum PlaceCategory: String, Decodable, Hashable {
+enum PlaceCategory: String, Decodable, Hashable, CaseIterable {
     case temples
     case food
     case nature
@@ -21,6 +21,18 @@ enum PlaceCategory: String, Decodable, Hashable {
     case shopping
     case culture
     case viewpoints
+
+    var title: String {
+        switch self {
+        case .temples: "Temples & Shrines"
+        case .food: "Food & Cafes"
+        case .nature: "Nature"
+        case .entertainment: "Entertainment"
+        case .shopping: "Shopping"
+        case .culture: "Culture"
+        case .viewpoints: "Viewpoints"
+        }
+    }
 }
 
 struct CategoryInfo: Decodable, Identifiable {
@@ -51,6 +63,8 @@ struct Place: Decodable, Identifiable, Hashable {
     let city: String
     let region: String
     let imageURLs: [String]
+    var imageCredit: String? = nil
+    var imageSourceURL: String? = nil
     let price: String
     let hours: String
     let closedDays: String?

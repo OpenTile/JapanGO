@@ -39,6 +39,20 @@ struct PlaceDetailView: View {
                     }
                     .padding(.top, 50)
                 }
+                .overlay(alignment: .bottomTrailing) {
+                    if let imageSourceURL = place.imageSourceURL,
+                       let url = URL(string: imageSourceURL) {
+                        Link(place.imageCredit ?? "Image credit", destination: url)
+                            .font(.system(size: 11, weight: .medium))
+                            .foregroundStyle(.whiteJG)
+                            .padding(.horizontal, 10)
+                            .padding(.vertical, 6)
+                            .background(Color.black.opacity(0.55))
+                            .clipShape(Capsule())
+                            .padding(.trailing, 16)
+                            .padding(.bottom, 42)
+                    }
+                }
             //InformationView
             VStack(alignment: .leading) {
                 VStack(alignment: .leading, spacing: 10) {
@@ -82,14 +96,17 @@ struct PlaceDetailView: View {
                     .padding(.leading, 20)
 
                 Button {
-                    favoriteViewModel.addToFavorite(place: place)
+                    Task {
+                        await favoriteViewModel.toggleFavorite(place: place)
+                    }
                 } label: {
-                    Text("Add to Favorite")
+                    Text(favoriteViewModel.isFavorite(id: place.id) ? "Remove from Favorites" : "Add to Favorite")
                         .foregroundStyle(.whiteJG)
                         .frame(maxWidth: .infinity)
                         .padding()
                         .background(Capsule().fill(.blackGrayJG))
                 }
+                .disabled(favoriteViewModel.isLoading || favoriteViewModel.pendingPlaceIDs.contains(place.id))
                 .padding(20)
             }
             .frame(maxWidth: .infinity)
@@ -103,5 +120,5 @@ struct PlaceDetailView: View {
 
 #Preview {
     PlaceDetailView(place: Place.mock)
-        .environmentObject(FavoriteViewModel(repository: CoreDataManager()))
+        .environmentObject(FavoriteViewModel(service: RemoteFavoriteService(userID: "preview")))
 }

@@ -16,6 +16,7 @@ struct PlaceCardView: View {
     let cardWidth: CGFloat
     let cardheight: CGFloat
     var isFavorite: Bool
+    var isFavoritePending = false
 
     var onFavoriteTap: () -> Void
 
@@ -35,6 +36,7 @@ struct PlaceCardView: View {
                             .font(.system(size: 20))
                     }
                 }
+                .disabled(isFavoritePending)
                 .padding(20)
             }
             .overlay(alignment: .bottom) {

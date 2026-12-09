@@ -9,6 +9,9 @@ import SwiftUI
 
 struct FavoriteCardView: View {
     let place: Place
+    let note: String?
+    let canEditNote: Bool
+    let onEditNote: () -> Void
 
     var body: some View {
         VStack(spacing: 12) {
@@ -70,6 +73,22 @@ struct FavoriteCardView: View {
                         .clipShape(Capsule())
                 }
             }
+
+            VStack(alignment: .leading, spacing: 8) {
+                if let note, !note.isEmpty {
+                    Text(note)
+                        .font(.subheadline)
+                        .foregroundStyle(.secondary)
+                }
+
+                Button(action: onEditNote) {
+                    Label(note?.isEmpty == false ? "Edit note" : "Add note", systemImage: "square.and.pencil")
+                        .font(.subheadline)
+                }
+                .buttonStyle(.borderless)
+                .disabled(!canEditNote)
+            }
+            .frame(maxWidth: .infinity, alignment: .leading)
         }
         .padding(16)
         .background(
@@ -85,5 +104,5 @@ struct FavoriteCardView: View {
 }
 
 #Preview {
-    FavoriteCardView(place: Place.mock)
+    FavoriteCardView(place: Place.mock, note: "Arrive before 7 AM", canEditNote: true) {}
 }

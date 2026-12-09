@@ -43,8 +43,17 @@ struct AllPlacesView: View {
                 ScrollView {
                     LazyVGrid(columns: columns, spacing: 10) {
                         ForEach(viewModel.previewPlaces) { place in
-                            PlaceCardView(url: place.imageURLs[0], placeName: place.name, placePrice: place.price, placeDescription: place.descriptionEN,cardWidth: 180, cardheight: 240, isFavorite: favoriteViewModel.isFavorite(id: place.id)) {
-                                favoriteViewModel.toggleFavorite(place: place)
+                            PlaceCardView(
+                                url: place.imageURLs[0],
+                                placeName: place.name,
+                                placePrice: place.price,
+                                placeDescription: place.descriptionEN,
+                                cardWidth: 180,
+                                cardheight: 240,
+                                isFavorite: favoriteViewModel.isFavorite(id: place.id),
+                                isFavoritePending: favoriteViewModel.isLoading || favoriteViewModel.pendingPlaceIDs.contains(place.id)
+                            ) {
+                                Task { await favoriteViewModel.toggleFavorite(place: place) }
                             }
                                 .onTapGesture {
                                     path.append(Route.placeDetail(place))

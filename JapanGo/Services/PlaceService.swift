@@ -13,11 +13,11 @@ enum PlaceServiceError: Error {
 }
 
 protocol PlaceService {
-    func getPlaces() async throws -> PlaceData
+    func getPlaces() async throws -> [Place]
 }
 
 final class LocalPlaceService: PlaceService {
-    func getPlaces() async throws -> PlaceData {
+    func getPlaces() async throws -> [Place] {
 
         guard let url = Bundle.main.url(forResource: "Places", withExtension: "json") else {
             throw PlaceServiceError.fileNotFound
@@ -26,8 +26,8 @@ final class LocalPlaceService: PlaceService {
         let data = try Data(contentsOf: url)
 
         do {
-            let places = try JSONDecoder().decode(PlaceData.self, from: data)
-            return places
+            let placeData = try JSONDecoder().decode(PlaceData.self, from: data)
+            return placeData.places
         } catch {
             throw PlaceServiceError.decodingFailed(error)
         }

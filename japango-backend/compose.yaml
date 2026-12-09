@@ -1,0 +1,26 @@
+services:
+  postgres:
+    image: postgres:17
+    environment:
+      POSTGRES_DB: japango
+      POSTGRES_USER: japango
+      POSTGRES_PASSWORD: japango
+    ports:
+      - "127.0.0.1:5432:5432"
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+
+  backend:
+    build: .
+    image: japango-backend:local
+    depends_on:
+      - postgres
+    environment:
+      DB_URL: jdbc:postgresql://postgres:5432/japango
+      DB_USER: japango
+      DB_PASSWORD: japango
+    ports:
+      - "127.0.0.1:8081:8080"
+
+volumes:
+  postgres_data:

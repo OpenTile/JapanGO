@@ -16,7 +16,8 @@ final class AuthViewModel: ObservableObject {
     private let googleAuthService = GoogleAuthService()
     private let appleAuthService = AppleAuthService()
 
-    @Published var isLoggedIn: Bool = false
+    @Published private(set) var userID: String?
+    @Published private(set) var isDeletingAccount = false
     @Published var userName: String = ""
     @Published var email: String = ""
     @Published var photoURL: URL?
@@ -63,14 +64,14 @@ final class AuthViewModel: ObservableObject {
     }
 
     private func setUser(user: User) {
-        isLoggedIn = true
+        userID = user.uid
         userName = user.displayName ?? ""
         email = user.email ?? ""
         photoURL = user.photoURL
     }
 
     private func clearUser() {
-        isLoggedIn = false
+        userID = nil
         userName = ""
         email = ""
         photoURL = nil
@@ -78,5 +79,27 @@ final class AuthViewModel: ObservableObject {
 
     func logout() {
         googleAuthService.logout()
+    }
+
+    func deleteAccount(beforeDelete: () async throws -> Void) async throws {
+        guard !isDeletingAccount else { return }
+        guard let user = Auth.auth().currentUser, user.uid == userID else {
+            throw URLError(.userAuthenticationRequired)
+        }
+
+        isDeletingAccount = true
+        defer { isDeletingAccount = false }
+
+        try await beforeDelete()
+        guard Auth.auth().currentUser?.uid == user.uid else {
+            throw URLError(.userAuthenticationRequired)
+        }
+        try await user.delete()
+
+        if let currentUser = Auth.auth().currentUser, currentUser.uid != user.uid {
+            return
+        }
+        googleAuthService.logout()
+        clearUser()
     }
 }

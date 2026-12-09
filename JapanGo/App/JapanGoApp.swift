@@ -16,7 +16,6 @@ struct JapanGoApp: App {
 
     init() {
         FirebaseApp.configure()
-        StringArrayTransformer.register()
 
         let apiKey = Configuration.googleMapsAPIKey
         GMSServices.provideAPIKey(apiKey)
@@ -25,24 +24,23 @@ struct JapanGoApp: App {
         UIWindow.appearance().backgroundColor = .blackJG
     }
 
-    @StateObject var exploreViewModel = ExploreViewModel(service: LocalPlaceService())
-    @StateObject var favoriteViewModel = FavoriteViewModel(repository: CoreDataManager())
+    @StateObject var exploreViewModel = ExploreViewModel(service: RemotePlaceService())
     @StateObject var authViewModel = AuthViewModel()
 
     var body: some Scene {
         WindowGroup {
             Group {
-                if !authViewModel.isLoggedIn {
-                    LoginView()
+                if let userID = authViewModel.userID {
+                    RootView(userID: userID)
+                        .id(userID)
                 } else {
-                    RootView()
+                    LoginView()
                 }
             }
             .onOpenURL { url in
                 GIDSignIn.sharedInstance.handle(url)
             }
             .environmentObject(authViewModel)
-            .environmentObject(favoriteViewModel)
             .environmentObject(exploreViewModel)
         }
     }

@@ -89,16 +89,14 @@
       "descriptionRU": "Знаменитое синтоистское святилище с тысячами алых ворот тории в лесистых холмах.",
       "category": "temples",
       "rating": 4.8,
-      "latitude": 34.9671,
-      "longitude": 135.7727,
+      "latitude": 34.967222,
+      "longitude": 135.772778,
       "address": "68 Fukakusa Yabunouchicho, Fushimi-ku, Kyoto",
       "addressJP": "京都市伏見区深草藪之内町68",
       "city": "Kyoto",
       "region": "Kansai",
       "imageURLs": [
-        "https://images.unsplash.com/photo-1478436127897-769e1b3f0f36?w=800",
-        "https://images.unsplash.com/photo-1576675784432-994941412b3d?w=800",
-        "https://images.unsplash.com/photo-1528360983277-13d401cdc186?w=800"
+        "https://upload.wikimedia.org/wikipedia/commons/0/0e/Torii_path_with_lantern_at_Fushimi_Inari_Taisha_Shrine%2C_Kyoto%2C_Japan.jpg"
       ],
       "price": "Free",
       "hours": "24/7",
@@ -116,7 +114,9 @@
         "iconic",
         "free"
       ],
-      "seasonRecommendation": "Year-round, especially autumn"
+      "seasonRecommendation": "Year-round, especially autumn",
+      "imageCredit": "Image: Wikimedia Commons",
+      "imageSourceURL": "https://upload.wikimedia.org/wikipedia/commons/0/0e/Torii_path_with_lantern_at_Fushimi_Inari_Taisha_Shrine%2C_Kyoto%2C_Japan.jpg"
     },
     {
       "id": "2",
@@ -126,16 +126,14 @@
       "descriptionRU": "Старейший храм Токио в Асакуса со знаменитыми воротами Каминаримон.",
       "category": "temples",
       "rating": 4.7,
-      "latitude": 35.7148,
-      "longitude": 139.7967,
+      "latitude": 35.714722,
+      "longitude": 139.79675,
       "address": "2-3-1 Asakusa, Taito-ku, Tokyo",
       "addressJP": "東京都台東区浅草2-3-1",
       "city": "Tokyo",
       "region": "Kanto",
       "imageURLs": [
-        "https://images.unsplash.com/photo-1570459027562-4a916cc6113f?w=800",
-        "https://images.unsplash.com/photo-1583766395091-2eb9994ed094?w=800",
-        "https://images.unsplash.com/photo-1545569341-9eb8b30979d9?w=800"
+        "https://upload.wikimedia.org/wikipedia/commons/4/43/Sensoji_2023.jpg"
       ],
       "price": "Free",
       "hours": "6:00-17:00",
@@ -153,7 +151,9 @@
         "lantern",
         "free"
       ],
-      "seasonRecommendation": "Year-round"
+      "seasonRecommendation": "Year-round",
+      "imageCredit": "Image: Wikimedia Commons",
+      "imageSourceURL": "https://upload.wikimedia.org/wikipedia/commons/4/43/Sensoji_2023.jpg"
     },
     {
       "id": "3",
@@ -163,15 +163,14 @@
       "descriptionRU": "Дзен-буддийский храм, покрытый сусальным золотом, отражающийся в зеркальном пруду.",
       "category": "temples",
       "rating": 4.7,
-      "latitude": 35.0394,
-      "longitude": 135.7292,
+      "latitude": 35.0395,
+      "longitude": 135.7285,
       "address": "1 Kinkakujicho, Kita-ku, Kyoto",
       "addressJP": "京都市北区金閣寺町1",
       "city": "Kyoto",
       "region": "Kansai",
       "imageURLs": [
-        "https://images.unsplash.com/photo-1490806843957-31f4c9a91c65?w=800",
-        "https://images.unsplash.com/photo-1614865816782-82e0a9b2a5e7?w=800"
+        "https://upload.wikimedia.org/wikipedia/commons/0/0f/Golden_Pavilion_Kinkaku-ji_water_mirror_2024.jpg"
       ],
       "price": "¥500",
       "hours": "9:00-17:00",
@@ -189,7 +188,9 @@
         "pond",
         "iconic"
       ],
-      "seasonRecommendation": "Year-round, magical with snow"
+      "seasonRecommendation": "Year-round, magical with snow",
+      "imageCredit": "Image: Wikimedia Commons",
+      "imageSourceURL": "https://upload.wikimedia.org/wikipedia/commons/0/0f/Golden_Pavilion_Kinkaku-ji_water_mirror_2024.jpg"
     },
     {
       "id": "4",
@@ -199,15 +200,14 @@
       "descriptionRU": "Крупнейшая бронзовая статуя Будды в одном из крупнейших деревянных зданий мира.",
       "category": "temples",
       "rating": 4.7,
-      "latitude": 34.689,
-      "longitude": 135.8398,
+      "latitude": 34.689167,
+      "longitude": 135.839722,
       "address": "406-1 Zoshicho, Nara",
       "addressJP": "奈良市雑司町406-1",
       "city": "Nara",
       "region": "Kansai",
       "imageURLs": [
-        "https://images.unsplash.com/photo-1624601573012-efb68f3f150d?w=800",
-        "https://images.unsplash.com/photo-1578469645742-46cae010e5d6?w=800"
+        "https://upload.wikimedia.org/wikipedia/commons/2/2f/T%C5%8Ddai-ji_Kon-d%C5%8D.jpg"
       ],
       "price": "¥600",
       "hours": "7:30-17:30",
@@ -225,7 +225,9 @@
         "nara",
         "historic"
       ],
-      "seasonRecommendation": "Year-round"
+      "seasonRecommendation": "Year-round",
+      "imageCredit": "Image: Wikimedia Commons",
+      "imageSourceURL": "https://upload.wikimedia.org/wikipedia/commons/2/2f/T%C5%8Ddai-ji_Kon-d%C5%8D.jpg"
     },
     {
       "id": "5",
@@ -235,15 +237,14 @@
       "descriptionRU": "Умиротворённое святилище в лесу в центре Токио, посвящённое императору Мэйдзи.",
       "category": "temples",
       "rating": 4.6,
-      "latitude": 35.6764,
-      "longitude": 139.6993,
+      "latitude": 35.676111,
+      "longitude": 139.699167,
       "address": "1-1 Yoyogikamizonocho, Shibuya-ku, Tokyo",
       "addressJP": "東京都渋谷区代々木神園町1-1",
       "city": "Tokyo",
       "region": "Kanto",
       "imageURLs": [
-        "https://images.unsplash.com/photo-1582037928769-181cf6ea3d9f?w=800",
-        "https://images.unsplash.com/photo-1513407030348-c983a97b98d8?w=800"
+        "https://upload.wikimedia.org/wikipedia/commons/8/8b/Meiji_Jingu_2023-3.jpg"
       ],
       "price": "Free",
       "hours": "Sunrise to sunset",
@@ -261,7 +262,9 @@
         "harajuku",
         "free"
       ],
-      "seasonRecommendation": "Year-round"
+      "seasonRecommendation": "Year-round",
+      "imageCredit": "Image: Wikimedia Commons",
+      "imageSourceURL": "https://upload.wikimedia.org/wikipedia/commons/8/8b/Meiji_Jingu_2023-3.jpg"
     },
     {
       "id": "6",
@@ -271,15 +274,14 @@
       "descriptionRU": "Знаменитые плавающие тории на острове Миядзима.",
       "category": "temples",
       "rating": 4.8,
-      "latitude": 34.2961,
-      "longitude": 132.3198,
+      "latitude": 34.295833,
+      "longitude": 132.319722,
       "address": "1-1 Miyajimacho, Hatsukaichi, Hiroshima",
       "addressJP": "広島県廿日市市宮島町1-1",
       "city": "Hiroshima",
       "region": "Chugoku",
       "imageURLs": [
-        "https://images.unsplash.com/photo-1505069190533-da1c5512f6ff?w=800",
-        "https://images.unsplash.com/photo-1573455494060-c5595004fb6c?w=800"
+        "https://upload.wikimedia.org/wikipedia/commons/e/ef/Itsukushima_Shrine_Torii_Gate_%2813890465459%29.jpg"
       ],
       "price": "¥300",
       "hours": "6:30-18:00",
@@ -297,7 +299,9 @@
         "UNESCO",
         "iconic"
       ],
-      "seasonRecommendation": "Year-round, sunset"
+      "seasonRecommendation": "Year-round, sunset",
+      "imageCredit": "Image: Wikimedia Commons",
+      "imageSourceURL": "https://upload.wikimedia.org/wikipedia/commons/e/ef/Itsukushima_Shrine_Torii_Gate_%2813890465459%29.jpg"
     },
     {
       "id": "7",
@@ -307,15 +311,14 @@
       "descriptionRU": "Исторический храм с деревянной террасой и панорамой Киото.",
       "category": "temples",
       "rating": 4.7,
-      "latitude": 34.9949,
+      "latitude": 34.995,
       "longitude": 135.785,
       "address": "1-294 Kiyomizu, Higashiyama-ku, Kyoto",
       "addressJP": "京都市東山区清水1-294",
       "city": "Kyoto",
       "region": "Kansai",
       "imageURLs": [
-        "https://images.unsplash.com/photo-1493976040374-85c8e12f0c0e?w=800",
-        "https://images.unsplash.com/photo-1558862107-d49ef2451c2b?w=800"
+        "https://upload.wikimedia.org/wikipedia/commons/3/3c/Kiyomizu.jpg"
       ],
       "price": "¥400",
       "hours": "6:00-18:00",
@@ -333,7 +336,9 @@
         "UNESCO",
         "wooden"
       ],
-      "seasonRecommendation": "Spring and autumn"
+      "seasonRecommendation": "Spring and autumn",
+      "imageCredit": "Image: Wikimedia Commons",
+      "imageSourceURL": "https://upload.wikimedia.org/wikipedia/commons/3/3c/Kiyomizu.jpg"
     },
     {
       "id": "8",
@@ -343,14 +348,14 @@
       "descriptionRU": "Святилище бога учёности среди тысяч сливовых деревьев.",
       "category": "temples",
       "rating": 4.5,
-      "latitude": 33.5216,
-      "longitude": 130.5346,
+      "latitude": 33.521389,
+      "longitude": 130.534722,
       "address": "4-7-1 Saifu, Dazaifu, Fukuoka",
       "addressJP": "福岡県太宰府市宰府4-7-1",
       "city": "Fukuoka",
       "region": "Kyushu",
       "imageURLs": [
-        "https://images.unsplash.com/photo-1551641506-ee5bf4cb45f1?w=800"
+        "https://upload.wikimedia.org/wikipedia/commons/8/8b/20100719_Dazaifu_Tenmangu_Shrine_3328.jpg"
       ],
       "price": "Free",
       "hours": "6:00-19:00",
@@ -368,7 +373,9 @@
         "fukuoka",
         "free"
       ],
-      "seasonRecommendation": "Feb-Mar (plum blossoms)"
+      "seasonRecommendation": "Feb-Mar (plum blossoms)",
+      "imageCredit": "Image: Wikimedia Commons",
+      "imageSourceURL": "https://upload.wikimedia.org/wikipedia/commons/8/8b/20100719_Dazaifu_Tenmangu_Shrine_3328.jpg"
     },
     {
       "id": "9",
@@ -378,15 +385,14 @@
       "descriptionRU": "Исторический рынок со свежими суши и уличной едой.",
       "category": "food",
       "rating": 4.7,
-      "latitude": 35.6654,
-      "longitude": 139.7707,
+      "latitude": 35.665459,
+      "longitude": 139.770638,
       "address": "4-16-2 Tsukiji, Chuo-ku, Tokyo",
       "addressJP": "東京都中央区築地4-16-2",
       "city": "Tokyo",
       "region": "Kanto",
       "imageURLs": [
-        "https://images.unsplash.com/photo-1553621042-f6e147245754?w=800",
-        "https://images.unsplash.com/photo-1579871494447-9811cf80d66c?w=800"
+        "https://upload.wikimedia.org/wikipedia/commons/f/fd/2018_Tsukiji_fish_market.jpg"
       ],
       "price": "Free entry, food from ¥300",
       "hours": "5:00-14:00",
@@ -404,7 +410,9 @@
         "street food",
         "morning"
       ],
-      "seasonRecommendation": "Year-round"
+      "seasonRecommendation": "Year-round",
+      "imageCredit": "Image: Wikimedia Commons",
+      "imageSourceURL": "https://upload.wikimedia.org/wikipedia/commons/f/fd/2018_Tsukiji_fish_market.jpg"
     },
     {
       "id": "10",
@@ -414,15 +422,14 @@
       "descriptionRU": "Самая знаменитая гастро-улица Осаки с неоновой набережной.",
       "category": "food",
       "rating": 4.7,
-      "latitude": 34.6687,
-      "longitude": 135.5013,
+      "latitude": 34.668708,
+      "longitude": 135.501308,
       "address": "Dotonbori, Chuo-ku, Osaka",
       "addressJP": "大阪市中央区道頓堀",
       "city": "Osaka",
       "region": "Kansai",
       "imageURLs": [
-        "https://images.unsplash.com/photo-1590559899731-a382839e5549?w=800",
-        "https://images.unsplash.com/photo-1551218808-94e220e084d2?w=800"
+        "https://upload.wikimedia.org/wikipedia/commons/f/f4/Osaka_Dotonbori_Ebisu_Bridge.jpg"
       ],
       "price": "Free entry, food from ¥500",
       "hours": "24/7",
@@ -440,7 +447,9 @@
         "nightlife",
         "iconic"
       ],
-      "seasonRecommendation": "Year-round, best at night"
+      "seasonRecommendation": "Year-round, best at night",
+      "imageCredit": "Image: Wikimedia Commons",
+      "imageSourceURL": "https://upload.wikimedia.org/wikipedia/commons/f/f4/Osaka_Dotonbori_Ebisu_Bridge.jpg"
     },
     {
       "id": "11",
@@ -450,15 +459,14 @@
       "descriptionRU": "400-летний узкий рынок Киото с 100+ магазинами.",
       "category": "food",
       "rating": 4.5,
-      "latitude": 35.005,
-      "longitude": 135.7649,
+      "latitude": 35.005008,
+      "longitude": 135.764985,
       "address": "Nishikikoji-dori, Nakagyo-ku, Kyoto",
       "addressJP": "京都市中京区錦小路通",
       "city": "Kyoto",
       "region": "Kansai",
       "imageURLs": [
-        "https://images.unsplash.com/photo-1553621042-f6e147245754?w=800",
-        "https://images.unsplash.com/photo-1535007813616-4bea1ef8c0e5?w=800"
+        "https://upload.wikimedia.org/wikipedia/commons/c/ce/Nishiki_Ichiba_by_matsuyuki.jpg"
       ],
       "price": "Free entry",
       "hours": "10:00-17:00",
@@ -475,7 +483,9 @@
         "pickles",
         "kyoto"
       ],
-      "seasonRecommendation": "Year-round"
+      "seasonRecommendation": "Year-round",
+      "imageCredit": "Image: Wikimedia Commons",
+      "imageSourceURL": "https://upload.wikimedia.org/wikipedia/commons/c/ce/Nishiki_Ichiba_by_matsuyuki.jpg"
     },
     {
       "id": "12",
@@ -485,15 +495,14 @@
       "descriptionRU": "Знаменитый утренний рынок Хоккайдо — крабы, уни, икра.",
       "category": "food",
       "rating": 4.6,
-      "latitude": 41.7729,
-      "longitude": 140.7263,
+      "latitude": 41.772766,
+      "longitude": 140.726386,
       "address": "9-19 Wakamatsu-cho, Hakodate",
       "addressJP": "函館市若松町9-19",
       "city": "Hakodate",
       "region": "Hokkaido",
       "imageURLs": [
-        "https://images.unsplash.com/photo-1553621042-f6e147245754?w=800",
-        "https://images.unsplash.com/photo-1579871494447-9811cf80d66c?w=800"
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/2/21/Hakodate_Asaichi_Hokkaido_Japan05bs5.jpg/1280px-Hakodate_Asaichi_Hokkaido_Japan05bs5.jpg"
       ],
       "price": "Free entry",
       "hours": "5:00-14:00",
@@ -511,7 +520,9 @@
         "hokkaido",
         "market"
       ],
-      "seasonRecommendation": "Year-round"
+      "seasonRecommendation": "Year-round",
+      "imageCredit": "Image: Wikimedia Commons",
+      "imageSourceURL": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/21/Hakodate_Asaichi_Hokkaido_Japan05bs5.jpg/1280px-Hakodate_Asaichi_Hokkaido_Japan05bs5.jpg"
     },
     {
       "id": "13",
@@ -521,15 +532,14 @@
       "descriptionRU": "Ностальгические переулки у Синдзюку с барами якитори.",
       "category": "food",
       "rating": 4.4,
-      "latitude": 35.6935,
-      "longitude": 139.6982,
+      "latitude": 35.693635,
+      "longitude": 139.698842,
       "address": "1-2 Nishishinjuku, Tokyo",
       "addressJP": "東京都新宿区西新宿1-2",
       "city": "Tokyo",
       "region": "Kanto",
       "imageURLs": [
-        "https://images.unsplash.com/photo-1514933651103-005eec06c04b?w=800",
-        "https://images.unsplash.com/photo-1551218808-94e220e084d2?w=800"
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/4/45/Entrance_to_Omoide_Yokocho.jpg/1280px-Entrance_to_Omoide_Yokocho.jpg"
       ],
       "price": "Food from ¥500",
       "hours": "17:00-midnight",
@@ -547,7 +557,9 @@
         "nightlife",
         "shinjuku"
       ],
-      "seasonRecommendation": "Year-round"
+      "seasonRecommendation": "Year-round",
+      "imageCredit": "Image: Wikimedia Commons",
+      "imageSourceURL": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/45/Entrance_to_Omoide_Yokocho.jpg/1280px-Entrance_to_Omoide_Yokocho.jpg"
     },
     {
       "id": "14",
@@ -557,14 +569,14 @@
       "descriptionRU": "Легендарные уличные палатки на набережной — хаката-рамен.",
       "category": "food",
       "rating": 4.6,
-      "latitude": 33.5934,
-      "longitude": 130.4025,
+      "latitude": 33.593289,
+      "longitude": 130.405747,
       "address": "Nakasu, Hakata-ku, Fukuoka",
       "addressJP": "福岡市博多区中洲",
       "city": "Fukuoka",
       "region": "Kyushu",
       "imageURLs": [
-        "https://images.unsplash.com/photo-1514933651103-005eec06c04b?w=800"
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e5/Nakasu-yatai.JPG/1280px-Nakasu-yatai.JPG"
       ],
       "price": "From ¥600",
       "hours": "18:00-2:00 AM",
@@ -581,7 +593,9 @@
         "street food",
         "nightlife"
       ],
-      "seasonRecommendation": "Year-round, evenings"
+      "seasonRecommendation": "Year-round, evenings",
+      "imageCredit": "Image: Wikimedia Commons",
+      "imageSourceURL": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e5/Nakasu-yatai.JPG/1280px-Nakasu-yatai.JPG"
     },
     {
       "id": "15",
@@ -591,15 +605,14 @@
       "descriptionRU": "Атмосферный переулок Киото с ресторанами и чайными.",
       "category": "food",
       "rating": 4.4,
-      "latitude": 35.0057,
-      "longitude": 135.7708,
+      "latitude": 35.005958,
+      "longitude": 135.770673,
       "address": "Pontocho, Nakagyo-ku, Kyoto",
       "addressJP": "京都市中京区先斗町",
       "city": "Kyoto",
       "region": "Kansai",
       "imageURLs": [
-        "https://images.unsplash.com/photo-1545569341-9eb8b30979d9?w=800",
-        "https://images.unsplash.com/photo-1514933651103-005eec06c04b?w=800"
+        "https://upload.wikimedia.org/wikipedia/commons/6/68/Pontocho_by_Wolfiewolf_in_Nabeyacho%2C_Kyoto.jpg"
       ],
       "price": "Varies",
       "hours": "17:00-23:00",
@@ -616,7 +629,9 @@
         "evening",
         "geisha district"
       ],
-      "seasonRecommendation": "Summer (terraces), year-round"
+      "seasonRecommendation": "Summer (terraces), year-round",
+      "imageCredit": "Image: Wikimedia Commons",
+      "imageSourceURL": "https://upload.wikimedia.org/wikipedia/commons/6/68/Pontocho_by_Wolfiewolf_in_Nabeyacho%2C_Kyoto.jpg"
     },
     {
       "id": "16",
@@ -626,14 +641,14 @@
       "descriptionRU": "Яркий крытый рынок Окинавы с тропической рыбой.",
       "category": "food",
       "rating": 4.4,
-      "latitude": 26.2155,
-      "longitude": 127.6851,
+      "latitude": 26.214803,
+      "longitude": 127.688843,
       "address": "2-10-1 Matsuo, Naha, Okinawa",
       "addressJP": "沖縄県那覇市松尾2-10-1",
       "city": "Naha",
       "region": "Okinawa",
       "imageURLs": [
-        "https://images.unsplash.com/photo-1553621042-f6e147245754?w=800"
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3c/Naha_City_First_Makishi_Public_Market_new_building.JPG/1280px-Naha_City_First_Makishi_Public_Market_new_building.JPG"
       ],
       "price": "Free entry",
       "hours": "8:00-21:00",
@@ -650,7 +665,9 @@
         "market",
         "seafood"
       ],
-      "seasonRecommendation": "Year-round"
+      "seasonRecommendation": "Year-round",
+      "imageCredit": "Image: Wikimedia Commons",
+      "imageSourceURL": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3c/Naha_City_First_Makishi_Public_Market_new_building.JPG/1280px-Naha_City_First_Makishi_Public_Market_new_building.JPG"
     },
     {
       "id": "17",
@@ -660,15 +677,14 @@
       "descriptionRU": "Культовая вершина Японии (3776 м) — ЮНЕСКО, высочайшая гора страны.",
       "category": "nature",
       "rating": 4.9,
-      "latitude": 35.3606,
-      "longitude": 138.7274,
+      "latitude": 35.360833,
+      "longitude": 138.7275,
       "address": "Fujinomiya, Shizuoka / Fujiyoshida, Yamanashi",
       "addressJP": "静岡県富士宮市/山梨県富士吉田市",
       "city": "Fujinomiya",
       "region": "Chubu",
       "imageURLs": [
-        "https://images.unsplash.com/photo-1490806843957-31f4c9a91c65?w=800",
-        "https://images.unsplash.com/photo-1578271887552-5ac3a72752bc?w=800"
+        "https://upload.wikimedia.org/wikipedia/commons/f/f8/View_of_Mount_Fuji_from_%C5%8Cwakudani_20211202.jpg"
       ],
       "price": "¥1,000 (conservation fee)",
       "hours": "Climbing: July-September",
@@ -686,7 +702,9 @@
         "sacred",
         "hiking"
       ],
-      "seasonRecommendation": "Jul-Sep (climbing), year-round (viewing)"
+      "seasonRecommendation": "Jul-Sep (climbing), year-round (viewing)",
+      "imageCredit": "Image: Wikimedia Commons",
+      "imageSourceURL": "https://upload.wikimedia.org/wikipedia/commons/f/f8/View_of_Mount_Fuji_from_%C5%8Cwakudani_20211202.jpg"
     },
     {
       "id": "18",
@@ -696,15 +714,14 @@
       "descriptionRU": "Волшебная тропа среди высоких бамбуковых стеблей в западном Киото.",
       "category": "nature",
       "rating": 4.7,
-      "latitude": 35.017,
-      "longitude": 135.6713,
+      "latitude": 35.017209,
+      "longitude": 135.671261,
       "address": "Sagaogurayama, Ukyo-ku, Kyoto",
       "addressJP": "京都市右京区嵯峨小倉山",
       "city": "Kyoto",
       "region": "Kansai",
       "imageURLs": [
-        "https://images.unsplash.com/photo-1528164344885-47d68b0c8bc1?w=800",
-        "https://images.unsplash.com/photo-1504198453319-5ce911bafcde?w=800"
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c5/Arashiyama_Bamboo_Grove.jpg/1280px-Arashiyama_Bamboo_Grove.jpg"
       ],
       "price": "Free",
       "hours": "24/7",
@@ -722,7 +739,9 @@
         "iconic",
         "free"
       ],
-      "seasonRecommendation": "Year-round, early morning"
+      "seasonRecommendation": "Year-round, early morning",
+      "imageCredit": "Image: Wikimedia Commons",
+      "imageSourceURL": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c5/Arashiyama_Bamboo_Grove.jpg/1280px-Arashiyama_Bamboo_Grove.jpg"
     },
     {
       "id": "19",
@@ -732,15 +751,14 @@
       "descriptionRU": "Парк с 1000+ дружелюбных свободных оленей — символ Нары.",
       "category": "nature",
       "rating": 4.7,
-      "latitude": 34.6851,
-      "longitude": 135.843,
+      "latitude": 34.685087,
+      "longitude": 135.843013,
       "address": "Nara, Nara Prefecture",
       "addressJP": "奈良県奈良市",
       "city": "Nara",
       "region": "Kansai",
       "imageURLs": [
-        "https://images.unsplash.com/photo-1590559899731-a382839e5549?w=800",
-        "https://images.unsplash.com/photo-1578469645742-46cae010e5d6?w=800"
+        "https://upload.wikimedia.org/wikipedia/commons/b/b4/Nara_Park_-_panoramio_%282%29.jpg"
       ],
       "price": "Free",
       "hours": "24/7",
@@ -758,7 +776,9 @@
         "family",
         "nara"
       ],
-      "seasonRecommendation": "Year-round"
+      "seasonRecommendation": "Year-round",
+      "imageCredit": "Image: Wikimedia Commons",
+      "imageSourceURL": "https://upload.wikimedia.org/wikipedia/commons/b/b4/Nara_Park_-_panoramio_%282%29.jpg"
     },
     {
       "id": "20",
@@ -768,14 +788,14 @@
       "descriptionRU": "Знаменитые снежные обезьяны в горячих источниках гор Нагано.",
       "category": "nature",
       "rating": 4.6,
-      "latitude": 36.7331,
-      "longitude": 138.4631,
+      "latitude": 36.732778,
+      "longitude": 138.4625,
       "address": "6845 Yamanouchi, Shimotakai-gun, Nagano",
       "addressJP": "長野県下高井郡山ノ内町6845",
       "city": "Yamanouchi",
       "region": "Chubu",
       "imageURLs": [
-        "https://images.unsplash.com/photo-1503852754931-9d2c04cf8f5d?w=800"
+        "https://upload.wikimedia.org/wikipedia/commons/9/9d/Jigokudani_Hotspring_Gorakuen.JPG"
       ],
       "price": "¥800",
       "hours": "8:30-17:00",
@@ -793,7 +813,9 @@
         "wildlife",
         "winter"
       ],
-      "seasonRecommendation": "Winter (Dec-Mar)"
+      "seasonRecommendation": "Winter (Dec-Mar)",
+      "imageCredit": "Image: Wikimedia Commons",
+      "imageSourceURL": "https://upload.wikimedia.org/wikipedia/commons/9/9d/Jigokudani_Hotspring_Gorakuen.JPG"
     },
     {
       "id": "21",
@@ -803,15 +825,14 @@
       "descriptionRU": "Курорт с горячими источниками, видами на Фудзи и озером Аси.",
       "category": "nature",
       "rating": 4.6,
-      "latitude": 35.2326,
-      "longitude": 139.107,
+      "latitude": 35.232356,
+      "longitude": 139.106937,
       "address": "Hakone, Ashigarashimo-gun, Kanagawa",
       "addressJP": "神奈川県足柄下郡箱根町",
       "city": "Hakone",
       "region": "Kanto",
       "imageURLs": [
-        "https://images.unsplash.com/photo-1490806843957-31f4c9a91c65?w=800",
-        "https://images.unsplash.com/photo-1578271887552-5ac3a72752bc?w=800"
+        "https://upload.wikimedia.org/wikipedia/commons/b/b5/View_of_Mount_Fuji_from_Lake_Ashi.jpg"
       ],
       "price": "Hakone Free Pass from ¥6,100",
       "hours": "Varies",
@@ -829,7 +850,9 @@
         "volcanic",
         "day trip"
       ],
-      "seasonRecommendation": "Year-round, autumn"
+      "seasonRecommendation": "Year-round, autumn",
+      "imageCredit": "Image: Wikimedia Commons",
+      "imageSourceURL": "https://upload.wikimedia.org/wikipedia/commons/b/b5/View_of_Mount_Fuji_from_Lake_Ashi.jpg"
     },
     {
       "id": "22",
@@ -839,14 +862,14 @@
       "descriptionRU": "Остров с древним кедровым лесом (7000 лет). Вдохновение для «Мононоке».",
       "category": "nature",
       "rating": 4.8,
-      "latitude": 30.365,
-      "longitude": 130.505,
+      "latitude": 30.343889,
+      "longitude": 130.523889,
       "address": "Yakushima, Kagoshima",
       "addressJP": "鹿児島県屋久島町",
       "city": "Yakushima",
       "region": "Kyushu",
       "imageURLs": [
-        "https://images.unsplash.com/photo-1528164344885-47d68b0c8bc1?w=800"
+        "https://upload.wikimedia.org/wikipedia/commons/6/68/Yakushima.jpg"
       ],
       "price": "¥500 (conservation fee)",
       "hours": "Varies by trail",
@@ -864,7 +887,9 @@
         "UNESCO",
         "Ghibli"
       ],
-      "seasonRecommendation": "May-Oct"
+      "seasonRecommendation": "May-Oct",
+      "imageCredit": "Image: Wikimedia Commons",
+      "imageSourceURL": "https://upload.wikimedia.org/wikipedia/commons/6/68/Yakushima.jpg"
     },
     {
       "id": "23",
@@ -874,14 +899,14 @@
       "descriptionRU": "Кристальные воды у Окинавы с дайвингом и черепахами.",
       "category": "nature",
       "rating": 4.8,
-      "latitude": 26.1955,
-      "longitude": 127.3025,
+      "latitude": 26.2,
+      "longitude": 127.333,
       "address": "Zamami/Tokashiki, Okinawa",
       "addressJP": "沖縄県座間味村/渡嘉敷村",
       "city": "Zamami",
       "region": "Okinawa",
       "imageURLs": [
-        "https://images.unsplash.com/photo-1542640244-7e672d6cef4e?w=800"
+        "https://upload.wikimedia.org/wikipedia/commons/b/b6/Okinawa_kerama_islands.jpg"
       ],
       "price": "Ferry from ¥3,200",
       "hours": "Ferries vary",
@@ -899,7 +924,9 @@
         "beach",
         "island"
       ],
-      "seasonRecommendation": "Mar-Nov"
+      "seasonRecommendation": "Mar-Nov",
+      "imageCredit": "Image: Wikimedia Commons",
+      "imageSourceURL": "https://upload.wikimedia.org/wikipedia/commons/b/b6/Okinawa_kerama_islands.jpg"
     },
     {
       "id": "24",
@@ -909,24 +936,24 @@
       "descriptionRU": "Удалённая дикая природа ЮНЕСКО — медведи, киты, леса.",
       "category": "nature",
       "rating": 4.8,
-      "latitude": 44.0742,
-      "longitude": 145.0657,
+      "latitude": 44.124576,
+      "longitude": 145.080955,
       "address": "Shari-gun, Hokkaido",
       "addressJP": "北海道斜里郡",
       "city": "Shari",
       "region": "Hokkaido",
       "imageURLs": [
-        "https://images.unsplash.com/photo-1528164344885-47d68b0c8bc1?w=800"
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e0/140829_At_Shiretoko_Goko_Lakes_Hokkaido_Japan09s3.jpg/1280px-140829_At_Shiretoko_Goko_Lakes_Hokkaido_Japan09s3.jpg"
       ],
       "price": "¥500",
       "hours": "Varies",
       "closedDays": null,
       "website": "https://www.shiretoko.asia",
       "phoneNumber": null,
-      "nearestStation": "Shiretoko-Shari Station + Bus",
+      "nearestStation": "Shiretoko-Shari Station + Bus to Shiretoko Five Lakes",
       "walkFromStation": 0,
-      "tipsEN": "Take a boat tour to see bears from the sea — safer and spectacular.",
-      "tipsRU": "Лодочный тур к медведям с моря — безопасно и зрелищно.",
+      "tipsEN": "Use Shiretoko Five Lakes as the main visitor point. Bear rules and trail access change by season.",
+      "tipsRU": "Основная точка для визита — Shiretoko Five Lakes. Правила из-за медведей и доступ к тропам зависят от сезона.",
       "tags": [
         "bears",
         "wilderness",
@@ -934,7 +961,9 @@
         "remote",
         "wildlife"
       ],
-      "seasonRecommendation": "Summer (Jun-Sep)"
+      "seasonRecommendation": "Summer (Jun-Sep)",
+      "imageCredit": "Image: Wikimedia Commons",
+      "imageSourceURL": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e0/140829_At_Shiretoko_Goko_Lakes_Hokkaido_Japan09s3.jpg/1280px-140829_At_Shiretoko_Goko_Lakes_Hokkaido_Japan09s3.jpg"
     },
     {
       "id": "25",
@@ -944,14 +973,14 @@
       "descriptionRU": "Уникальный морской Disney-парк — один из лучших в мире.",
       "category": "entertainment",
       "rating": 4.8,
-      "latitude": 35.6267,
-      "longitude": 139.8851,
+      "latitude": 35.62671,
+      "longitude": 139.885077,
       "address": "1-13 Maihama, Urayasu, Chiba",
       "addressJP": "千葉県浦安市舞浜1-13",
       "city": "Urayasu",
       "region": "Kanto",
       "imageURLs": [
-        "https://images.unsplash.com/photo-1565027328408-f22b4c0e5684?w=800"
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d0/Tokyo_DisneySea-Volcania.jpg/1280px-Tokyo_DisneySea-Volcania.jpg"
       ],
       "price": "From ¥7,900",
       "hours": "8:00-22:00",
@@ -968,7 +997,9 @@
         "rides",
         "family"
       ],
-      "seasonRecommendation": "Year-round"
+      "seasonRecommendation": "Year-round",
+      "imageCredit": "Image: Wikimedia Commons",
+      "imageSourceURL": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d0/Tokyo_DisneySea-Volcania.jpg/1280px-Tokyo_DisneySea-Volcania.jpg"
     },
     {
       "id": "26",
@@ -978,31 +1009,33 @@
       "descriptionRU": "Иммерсивный музей цифрового искусства без границ.",
       "category": "entertainment",
       "rating": 4.7,
-      "latitude": 35.6256,
-      "longitude": 139.7756,
-      "address": "Azabudai Hills, Minato-ku, Tokyo",
-      "addressJP": "東京都港区麻布台1-2-4",
+      "latitude": 35.660113,
+      "longitude": 139.739936,
+      "address": "Azabudai Hills Garden Plaza B, 5-9-1 Toranomon, Minato-ku, Tokyo",
+      "addressJP": "東京都港区虎ノ門5-9-1 麻布台ヒルズ ガーデンプラザB",
       "city": "Tokyo",
       "region": "Kanto",
       "imageURLs": [
-        "https://images.unsplash.com/photo-1565027328408-f22b4c0e5684?w=800"
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/0/07/TeamLab_Borderless_Azabudai_Hills.jpg/1280px-TeamLab_Borderless_Azabudai_Hills.jpg"
       ],
       "price": "¥3,800",
       "hours": "10:00-21:00",
       "closedDays": "1st/3rd Tuesdays",
       "website": "https://www.teamlab.art",
       "phoneNumber": null,
-      "nearestStation": "Kamiyacho Station (Hibiya Line)",
-      "walkFromStation": 5,
-      "tipsEN": "Wear white clothes — art projects onto you beautifully. Arrive at opening.",
-      "tipsRU": "Наденьте белое — проекции красиво ложатся. Приходите к открытию.",
+      "nearestStation": "Kamiyacho Station",
+      "walkFromStation": 3,
+      "tipsEN": "This is the Azabudai Hills location, not the old Odaiba venue. Reserve timed tickets online.",
+      "tipsRU": "Это локация в Azabudai Hills, не старая Одайба. Бронируйте билеты на конкретное время онлайн.",
       "tags": [
         "digital art",
         "immersive",
         "interactive",
         "photography"
       ],
-      "seasonRecommendation": "Year-round (indoor)"
+      "seasonRecommendation": "Year-round (indoor)",
+      "imageCredit": "Image: Wikimedia Commons",
+      "imageSourceURL": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/07/TeamLab_Borderless_Azabudai_Hills.jpg/1280px-TeamLab_Borderless_Azabudai_Hills.jpg"
     },
     {
       "id": "27",
@@ -1012,14 +1045,14 @@
       "descriptionRU": "Парк с Миром Гарри Поттера и миром Nintendo.",
       "category": "entertainment",
       "rating": 4.7,
-      "latitude": 34.6654,
-      "longitude": 135.4323,
+      "latitude": 34.665442,
+      "longitude": 135.432338,
       "address": "2-1-33 Sakurajima, Konohana-ku, Osaka",
       "addressJP": "大阪市此花区桜島2-1-33",
       "city": "Osaka",
       "region": "Kansai",
       "imageURLs": [
-        "https://images.unsplash.com/photo-1565027328408-f22b4c0e5684?w=800"
+        "https://upload.wikimedia.org/wikipedia/commons/f/fd/USJ_5years.JPG"
       ],
       "price": "From ¥8,600",
       "hours": "8:00-21:00",
@@ -1036,7 +1069,9 @@
         "nintendo",
         "rides"
       ],
-      "seasonRecommendation": "Year-round"
+      "seasonRecommendation": "Year-round",
+      "imageCredit": "Image: Wikimedia Commons",
+      "imageSourceURL": "https://upload.wikimedia.org/wikipedia/commons/f/fd/USJ_5years.JPG"
     },
     {
       "id": "28",
@@ -1046,15 +1081,14 @@
       "descriptionRU": "Токийский район электроники, аниме и игр — рай отаку.",
       "category": "entertainment",
       "rating": 4.5,
-      "latitude": 35.7023,
-      "longitude": 139.7745,
+      "latitude": 35.698353,
+      "longitude": 139.773114,
       "address": "Sotokanda, Chiyoda-ku, Tokyo",
       "addressJP": "東京都千代田区外神田",
       "city": "Tokyo",
       "region": "Kanto",
       "imageURLs": [
-        "https://images.unsplash.com/photo-1551218808-94e220e084d2?w=800",
-        "https://images.unsplash.com/photo-1535007813616-4bea1ef8c0e5?w=800"
+        "https://upload.wikimedia.org/wikipedia/commons/6/60/Sotokanda%2C_Akihabara_Electric_Town_at_night_20231114.png"
       ],
       "price": "Free entry",
       "hours": "10:00-21:00",
@@ -1072,7 +1106,9 @@
         "manga",
         "otaku"
       ],
-      "seasonRecommendation": "Year-round"
+      "seasonRecommendation": "Year-round",
+      "imageCredit": "Image: Wikimedia Commons",
+      "imageSourceURL": "https://upload.wikimedia.org/wikipedia/commons/6/60/Sotokanda%2C_Akihabara_Electric_Town_at_night_20231114.png"
     },
     {
       "id": "29",
@@ -1082,14 +1118,14 @@
       "descriptionRU": "Музей студии Ghibli, спроектированный самим Миядзаки.",
       "category": "entertainment",
       "rating": 4.7,
-      "latitude": 35.6962,
-      "longitude": 139.5704,
+      "latitude": 35.696238,
+      "longitude": 139.570432,
       "address": "1-1-83 Shimorenjaku, Mitaka, Tokyo",
       "addressJP": "東京都三鷹市下連雀1-1-83",
       "city": "Tokyo",
       "region": "Kanto",
       "imageURLs": [
-        "https://images.unsplash.com/photo-1565027328408-f22b4c0e5684?w=800"
+        "https://upload.wikimedia.org/wikipedia/commons/4/45/Ghibli_Museum_2024.JPG"
       ],
       "price": "¥1,000",
       "hours": "10:00-18:00",
@@ -1107,7 +1143,9 @@
         "museum",
         "totoro"
       ],
-      "seasonRecommendation": "Year-round"
+      "seasonRecommendation": "Year-round",
+      "imageCredit": "Image: Wikimedia Commons",
+      "imageSourceURL": "https://upload.wikimedia.org/wikipedia/commons/4/45/Ghibli_Museum_2024.JPG"
     },
     {
       "id": "30",
@@ -1117,14 +1155,14 @@
       "descriptionRU": "Всемирно известный аквариум с китовыми акулами.",
       "category": "entertainment",
       "rating": 4.7,
-      "latitude": 26.6942,
-      "longitude": 127.8777,
+      "latitude": 26.69439,
+      "longitude": 127.87794,
       "address": "424 Ishikawa, Motobu-cho, Okinawa",
       "addressJP": "沖縄県国頭郡本部町石川424",
       "city": "Motobu",
       "region": "Okinawa",
       "imageURLs": [
-        "https://images.unsplash.com/photo-1565027328408-f22b4c0e5684?w=800"
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/4/47/Okinawa_Aquarium.jpg/1280px-Okinawa_Aquarium.jpg"
       ],
       "price": "¥2,180",
       "hours": "8:30-18:30",
@@ -1141,7 +1179,9 @@
         "okinawa",
         "family"
       ],
-      "seasonRecommendation": "Year-round (indoor)"
+      "seasonRecommendation": "Year-round (indoor)",
+      "imageCredit": "Image: Wikimedia Commons",
+      "imageSourceURL": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/47/Okinawa_Aquarium.jpg/1280px-Okinawa_Aquarium.jpg"
     },
     {
       "id": "31",
@@ -1151,14 +1191,14 @@
       "descriptionRU": "Главный театр кабуки Токио.",
       "category": "entertainment",
       "rating": 4.4,
-      "latitude": 35.6694,
-      "longitude": 139.7678,
+      "latitude": 35.669444,
+      "longitude": 139.767778,
       "address": "4-12-15 Ginza, Chuo-ku, Tokyo",
       "addressJP": "東京都中央区銀座4-12-15",
       "city": "Tokyo",
       "region": "Kanto",
       "imageURLs": [
-        "https://images.unsplash.com/photo-1545569341-9eb8b30979d9?w=800"
+        "https://upload.wikimedia.org/wikipedia/commons/b/bd/2019_Kabuki-za.jpg"
       ],
       "price": "From ¥1,000 (single act)",
       "hours": "Varies",
@@ -1175,7 +1215,9 @@
         "traditional",
         "performance"
       ],
-      "seasonRecommendation": "Year-round"
+      "seasonRecommendation": "Year-round",
+      "imageCredit": "Image: Wikimedia Commons",
+      "imageSourceURL": "https://upload.wikimedia.org/wikipedia/commons/b/bd/2019_Kabuki-za.jpg"
     },
     {
       "id": "32",
@@ -1185,14 +1227,14 @@
       "descriptionRU": "Культовое здание моды — родина молодёжных трендов.",
       "category": "shopping",
       "rating": 4.3,
-      "latitude": 35.6591,
-      "longitude": 139.6988,
+      "latitude": 35.65949,
+      "longitude": 139.698728,
       "address": "2-29-1 Dogenzaka, Shibuya-ku, Tokyo",
       "addressJP": "東京都渋谷区道玄坂2-29-1",
       "city": "Tokyo",
       "region": "Kanto",
       "imageURLs": [
-        "https://images.unsplash.com/photo-1551218808-94e220e084d2?w=800"
+        "https://upload.wikimedia.org/wikipedia/commons/7/7f/Shibuya_109_-_3.jpg"
       ],
       "price": "Free entry",
       "hours": "10:00-21:00",
@@ -1210,7 +1252,9 @@
         "shibuya",
         "iconic"
       ],
-      "seasonRecommendation": "Year-round"
+      "seasonRecommendation": "Year-round",
+      "imageCredit": "Image: Wikimedia Commons",
+      "imageSourceURL": "https://upload.wikimedia.org/wikipedia/commons/7/7f/Shibuya_109_-_3.jpg"
     },
     {
       "id": "33",
@@ -1220,14 +1264,14 @@
       "descriptionRU": "Огромный дискаунтер — от электроники до косплея, 24/7.",
       "category": "shopping",
       "rating": 4.3,
-      "latitude": 35.6944,
-      "longitude": 139.7006,
+      "latitude": 35.694038,
+      "longitude": 139.701681,
       "address": "1-16-5 Kabukicho, Shinjuku-ku, Tokyo",
       "addressJP": "東京都新宿区歌舞伎町1-16-5",
       "city": "Tokyo",
       "region": "Kanto",
       "imageURLs": [
-        "https://images.unsplash.com/photo-1551218808-94e220e084d2?w=800"
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1e/Kabukicho_Don_Quixote_%285401128462%29.jpg/1280px-Kabukicho_Don_Quixote_%285401128462%29.jpg"
       ],
       "price": "Free entry",
       "hours": "24/7",
@@ -1244,7 +1288,9 @@
         "24h",
         "tax-free"
       ],
-      "seasonRecommendation": "Year-round"
+      "seasonRecommendation": "Year-round",
+      "imageCredit": "Image: Wikimedia Commons",
+      "imageSourceURL": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1e/Kabukicho_Don_Quixote_%285401128462%29.jpg/1280px-Kabukicho_Don_Quixote_%285401128462%29.jpg"
     },
     {
       "id": "34",
@@ -1254,15 +1300,14 @@
       "descriptionRU": "Центр моды: Такэсита — каваий, Омотэсандо — люкс.",
       "category": "shopping",
       "rating": 4.5,
-      "latitude": 35.6702,
-      "longitude": 139.7028,
+      "latitude": 35.670168,
+      "longitude": 139.702687,
       "address": "Jingumae, Shibuya-ku, Tokyo",
       "addressJP": "東京都渋谷区神宮前",
       "city": "Tokyo",
       "region": "Kanto",
       "imageURLs": [
-        "https://images.unsplash.com/photo-1535007813616-4bea1ef8c0e5?w=800",
-        "https://images.unsplash.com/photo-1551218808-94e220e084d2?w=800"
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/5/52/2018_Tokyu_Plaza_Omotesando_Harajuku%2C_Omotesando%2C_Harajuku_%2829254914547%29.jpg/1280px-2018_Tokyu_Plaza_Omotesando_Harajuku%2C_Omotesando%2C_Harajuku_%2829254914547%29.jpg"
       ],
       "price": "Free entry",
       "hours": "10:00-20:00",
@@ -1279,7 +1324,9 @@
         "luxury",
         "harajuku"
       ],
-      "seasonRecommendation": "Year-round"
+      "seasonRecommendation": "Year-round",
+      "imageCredit": "Image: Wikimedia Commons",
+      "imageSourceURL": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/52/2018_Tokyu_Plaza_Omotesando_Harajuku%2C_Omotesando%2C_Harajuku_%2829254914547%29.jpg/1280px-2018_Tokyu_Plaza_Omotesando_Harajuku%2C_Omotesando%2C_Harajuku_%2829254914547%29.jpg"
     },
     {
       "id": "35",
@@ -1289,14 +1336,14 @@
       "descriptionRU": "Улица кухонных принадлежностей — ножи, керамика, муляжи еды.",
       "category": "shopping",
       "rating": 4.4,
-      "latitude": 35.7158,
-      "longitude": 139.7889,
+      "latitude": 35.714999,
+      "longitude": 139.788333,
       "address": "Matsugaya, Taito-ku, Tokyo",
       "addressJP": "東京都台東区松が谷",
       "city": "Tokyo",
       "region": "Kanto",
       "imageURLs": [
-        "https://images.unsplash.com/photo-1535007813616-4bea1ef8c0e5?w=800"
+        "https://upload.wikimedia.org/wikipedia/commons/e/e4/Kappabashi-dori_streetcorner_%28Kitchen_town_-_southern_end%29_Tokyo_Japan.jpg"
       ],
       "price": "Free entry",
       "hours": "9:00-17:00",
@@ -1313,7 +1360,9 @@
         "ceramics",
         "food samples"
       ],
-      "seasonRecommendation": "Year-round, weekdays"
+      "seasonRecommendation": "Year-round, weekdays",
+      "imageCredit": "Image: Wikimedia Commons",
+      "imageSourceURL": "https://upload.wikimedia.org/wikipedia/commons/e/e4/Kappabashi-dori_streetcorner_%28Kitchen_town_-_southern_end%29_Tokyo_Japan.jpg"
     },
     {
       "id": "36",
@@ -1323,14 +1372,14 @@
       "descriptionRU": "Самая длинная крытая аркада Осаки (600 м).",
       "category": "shopping",
       "rating": 4.4,
-      "latitude": 34.6729,
-      "longitude": 135.5015,
+      "latitude": 34.6725,
+      "longitude": 135.5,
       "address": "Shinsaibashi-suji, Chuo-ku, Osaka",
       "addressJP": "大阪市中央区心斎橋筋",
       "city": "Osaka",
       "region": "Kansai",
       "imageURLs": [
-        "https://images.unsplash.com/photo-1590559899731-a382839e5549?w=800"
+        "https://upload.wikimedia.org/wikipedia/commons/c/c8/Shinsaibashi_Osaka_Japan01-r.jpg"
       ],
       "price": "Free entry",
       "hours": "10:00-21:00",
@@ -1347,7 +1396,9 @@
         "fashion",
         "osaka"
       ],
-      "seasonRecommendation": "Year-round"
+      "seasonRecommendation": "Year-round",
+      "imageCredit": "Image: Wikimedia Commons",
+      "imageSourceURL": "https://upload.wikimedia.org/wikipedia/commons/c/c8/Shinsaibashi_Osaka_Japan01-r.jpg"
     },
     {
       "id": "37",
@@ -1357,14 +1408,14 @@
       "descriptionRU": "Богемный район — винтаж, инди-музыка, уютные кафе.",
       "category": "shopping",
       "rating": 4.4,
-      "latitude": 35.6614,
-      "longitude": 139.668,
+      "latitude": 35.661777,
+      "longitude": 139.667502,
       "address": "Kitazawa, Setagaya-ku, Tokyo",
       "addressJP": "東京都世田谷区北沢",
       "city": "Tokyo",
       "region": "Kanto",
       "imageURLs": [
-        "https://images.unsplash.com/photo-1535007813616-4bea1ef8c0e5?w=800"
+        "https://upload.wikimedia.org/wikipedia/commons/5/59/Shimokitazawa_Street_2015.jpg"
       ],
       "price": "Free entry",
       "hours": "11:00-20:00",
@@ -1382,7 +1433,9 @@
         "indie",
         "cafes"
       ],
-      "seasonRecommendation": "Year-round"
+      "seasonRecommendation": "Year-round",
+      "imageCredit": "Image: Wikimedia Commons",
+      "imageSourceURL": "https://upload.wikimedia.org/wikipedia/commons/5/59/Shimokitazawa_Street_2015.jpg"
     },
     {
       "id": "38",
@@ -1392,14 +1445,14 @@
       "descriptionRU": "Главная крытая аркада Саппоро — 200+ магазинов на 1 км.",
       "category": "shopping",
       "rating": 4.2,
-      "latitude": 43.0553,
-      "longitude": 141.349,
+      "latitude": 43.057678,
+      "longitude": 141.354116,
       "address": "Minami 2-3, Chuo-ku, Sapporo",
       "addressJP": "札幌市中央区南2-3条",
       "city": "Sapporo",
       "region": "Hokkaido",
       "imageURLs": [
-        "https://images.unsplash.com/photo-1535007813616-4bea1ef8c0e5?w=800"
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1c/Tanukikoji_Shopping_Arcade_-_Jul_21%2C_2023.jpg/1280px-Tanukikoji_Shopping_Arcade_-_Jul_21%2C_2023.jpg"
       ],
       "price": "Free entry",
       "hours": "10:00-21:00",
@@ -1417,7 +1470,9 @@
         "souvenirs",
         "hokkaido"
       ],
-      "seasonRecommendation": "Year-round"
+      "seasonRecommendation": "Year-round",
+      "imageCredit": "Image: Wikimedia Commons",
+      "imageSourceURL": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1c/Tanukikoji_Shopping_Arcade_-_Jul_21%2C_2023.jpg/1280px-Tanukikoji_Shopping_Arcade_-_Jul_21%2C_2023.jpg"
     },
     {
       "id": "39",
@@ -1427,14 +1482,14 @@
       "descriptionRU": "Мощный музей об атомной бомбардировке Хиросимы и мире.",
       "category": "culture",
       "rating": 4.8,
-      "latitude": 34.3915,
-      "longitude": 132.4536,
+      "latitude": 34.391389,
+      "longitude": 132.453889,
       "address": "1-2 Nakajima-cho, Naka-ku, Hiroshima",
       "addressJP": "広島市中区中島町1-2",
       "city": "Hiroshima",
       "region": "Chugoku",
       "imageURLs": [
-        "https://images.unsplash.com/photo-1545569341-9eb8b30979d9?w=800"
+        "https://upload.wikimedia.org/wikipedia/commons/c/cd/Hiroshima_Peace_Memorial_Museum_2009.jpg"
       ],
       "price": "¥200",
       "hours": "8:30-18:00",
@@ -1452,7 +1507,9 @@
         "memorial",
         "UNESCO"
       ],
-      "seasonRecommendation": "Year-round"
+      "seasonRecommendation": "Year-round",
+      "imageCredit": "Image: Wikimedia Commons",
+      "imageSourceURL": "https://upload.wikimedia.org/wikipedia/commons/c/cd/Hiroshima_Peace_Memorial_Museum_2009.jpg"
     },
     {
       "id": "40",
@@ -1462,14 +1519,14 @@
       "descriptionRU": "Самый впечатляющий оригинальный замок — «Белая цапля».",
       "category": "culture",
       "rating": 4.8,
-      "latitude": 34.8394,
-      "longitude": 134.6939,
+      "latitude": 34.839444,
+      "longitude": 134.693889,
       "address": "68 Honmachi, Himeji, Hyogo",
       "addressJP": "兵庫県姫路市本町68",
       "city": "Himeji",
       "region": "Kansai",
       "imageURLs": [
-        "https://images.unsplash.com/photo-1493976040374-85c8e12f0c0e?w=800"
+        "https://upload.wikimedia.org/wikipedia/commons/c/c1/Himeji_castle_in_may_2015.jpg"
       ],
       "price": "¥1,000",
       "hours": "9:00-17:00",
@@ -1487,7 +1544,9 @@
         "white",
         "iconic"
       ],
-      "seasonRecommendation": "Spring (cherry blossoms)"
+      "seasonRecommendation": "Spring (cherry blossoms)",
+      "imageCredit": "Image: Wikimedia Commons",
+      "imageSourceURL": "https://upload.wikimedia.org/wikipedia/commons/c/c1/Himeji_castle_in_may_2015.jpg"
     },
     {
       "id": "41",
@@ -1497,14 +1556,14 @@
       "descriptionRU": "Замок ЮНЕСКО со «соловьиными полами», скрипящими при ходьбе.",
       "category": "culture",
       "rating": 4.5,
-      "latitude": 35.0142,
-      "longitude": 135.7481,
+      "latitude": 35.014239,
+      "longitude": 135.748134,
       "address": "541 Nijojocho, Nakagyo-ku, Kyoto",
       "addressJP": "京都市中京区二条城町541",
       "city": "Kyoto",
       "region": "Kansai",
       "imageURLs": [
-        "https://images.unsplash.com/photo-1493976040374-85c8e12f0c0e?w=800"
+        "https://upload.wikimedia.org/wikipedia/commons/d/dd/NinomaruPalace.jpg"
       ],
       "price": "¥1,030",
       "hours": "8:45-17:00",
@@ -1521,7 +1580,9 @@
         "nightingale floors",
         "shogun"
       ],
-      "seasonRecommendation": "Spring"
+      "seasonRecommendation": "Spring",
+      "imageCredit": "Image: Wikimedia Commons",
+      "imageSourceURL": "https://upload.wikimedia.org/wikipedia/commons/d/dd/NinomaruPalace.jpg"
     },
     {
       "id": "42",
@@ -1531,14 +1592,14 @@
       "descriptionRU": "Культовый замок в огромном парке, символ Осаки.",
       "category": "culture",
       "rating": 4.4,
-      "latitude": 34.6873,
-      "longitude": 135.5262,
+      "latitude": 34.687222,
+      "longitude": 135.525833,
       "address": "1-1 Osakajo, Chuo-ku, Osaka",
       "addressJP": "大阪市中央区大阪城1-1",
       "city": "Osaka",
       "region": "Kansai",
       "imageURLs": [
-        "https://images.unsplash.com/photo-1590559899731-a382839e5549?w=800"
+        "https://upload.wikimedia.org/wikipedia/commons/c/ca/Osaka_Castle_03bs3200.jpg"
       ],
       "price": "¥600",
       "hours": "9:00-17:00",
@@ -1556,7 +1617,9 @@
         "osaka",
         "iconic"
       ],
-      "seasonRecommendation": "Spring, autumn"
+      "seasonRecommendation": "Spring, autumn",
+      "imageCredit": "Image: Wikimedia Commons",
+      "imageSourceURL": "https://upload.wikimedia.org/wikipedia/commons/c/ca/Osaka_Castle_03bs3200.jpg"
     },
     {
       "id": "43",
@@ -1566,14 +1629,14 @@
       "descriptionRU": "Старейший и крупнейший музей Японии.",
       "category": "culture",
       "rating": 4.6,
-      "latitude": 35.7189,
-      "longitude": 139.7766,
+      "latitude": 35.718835,
+      "longitude": 139.776521,
       "address": "13-9 Uenokoen, Taito-ku, Tokyo",
       "addressJP": "東京都台東区上野公園13-9",
       "city": "Tokyo",
       "region": "Kanto",
       "imageURLs": [
-        "https://images.unsplash.com/photo-1545569341-9eb8b30979d9?w=800"
+        "https://upload.wikimedia.org/wikipedia/commons/a/a5/Tokyo_National_Museum%2C_Honkan_2010.jpg"
       ],
       "price": "¥1,000",
       "hours": "9:30-17:00 (Fri-Sat to 21:00)",
@@ -1591,7 +1654,9 @@
         "ueno",
         "national"
       ],
-      "seasonRecommendation": "Year-round"
+      "seasonRecommendation": "Year-round",
+      "imageCredit": "Image: Wikimedia Commons",
+      "imageSourceURL": "https://upload.wikimedia.org/wikipedia/commons/a/a5/Tokyo_National_Museum%2C_Honkan_2010.jpg"
     },
     {
       "id": "44",
@@ -1601,14 +1666,14 @@
       "descriptionRU": "Восстановленный рюкюский замок — символ наследия королевства Рюкю.",
       "category": "culture",
       "rating": 4.3,
-      "latitude": 26.217,
-      "longitude": 127.719,
+      "latitude": 26.217031,
+      "longitude": 127.719475,
       "address": "1-2 Kinjocho, Shuri, Naha",
       "addressJP": "沖縄県那覇市首里金城町1-2",
       "city": "Naha",
       "region": "Okinawa",
       "imageURLs": [
-        "https://images.unsplash.com/photo-1542640244-7e672d6cef4e?w=800"
+        "https://upload.wikimedia.org/wikipedia/commons/5/56/Naha_Okinawa_Japan_Shuri-Castle-01.jpg"
       ],
       "price": "¥400",
       "hours": "8:30-18:00",
@@ -1625,7 +1690,9 @@
         "okinawa",
         "UNESCO"
       ],
-      "seasonRecommendation": "Year-round"
+      "seasonRecommendation": "Year-round",
+      "imageCredit": "Image: Wikimedia Commons",
+      "imageSourceURL": "https://upload.wikimedia.org/wikipedia/commons/5/56/Naha_Okinawa_Japan_Shuri-Castle-01.jpg"
     },
     {
       "id": "45",
@@ -1635,14 +1702,14 @@
       "descriptionRU": "Самое высокое сооружение Японии (634 м) с двумя смотровыми.",
       "category": "viewpoints",
       "rating": 4.5,
-      "latitude": 35.7101,
+      "latitude": 35.710063,
       "longitude": 139.8107,
       "address": "1-1-2 Oshiage, Sumida-ku, Tokyo",
       "addressJP": "東京都墨田区押上1-1-2",
       "city": "Tokyo",
       "region": "Kanto",
       "imageURLs": [
-        "https://images.unsplash.com/photo-1570459027562-4a916cc6113f?w=800"
+        "https://upload.wikimedia.org/wikipedia/commons/8/84/Tokyo_Skytree_2014_%E2%85%A2.jpg"
       ],
       "price": "¥2,100",
       "hours": "8:00-22:00",
@@ -1659,7 +1726,9 @@
         "observation",
         "panorama"
       ],
-      "seasonRecommendation": "Year-round, winter clearest"
+      "seasonRecommendation": "Year-round, winter clearest",
+      "imageCredit": "Image: Wikimedia Commons",
+      "imageSourceURL": "https://upload.wikimedia.org/wikipedia/commons/8/84/Tokyo_Skytree_2014_%E2%85%A2.jpg"
     },
     {
       "id": "46",
@@ -1669,14 +1738,14 @@
       "descriptionRU": "Открытая смотровая на 47 этаже Shibuya Scramble Square.",
       "category": "viewpoints",
       "rating": 4.6,
-      "latitude": 35.658,
-      "longitude": 139.7016,
+      "latitude": 35.658447,
+      "longitude": 139.702164,
       "address": "2-24-12 Shibuya, Tokyo",
       "addressJP": "東京都渋谷区渋谷2-24-12",
       "city": "Tokyo",
       "region": "Kanto",
       "imageURLs": [
-        "https://images.unsplash.com/photo-1551218808-94e220e084d2?w=800"
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3c/Shibuya_Scramble_Square_-_SHIBUYA_SKY_10.jpg/1280px-Shibuya_Scramble_Square_-_SHIBUYA_SKY_10.jpg"
       ],
       "price": "¥2,000",
       "hours": "10:00-22:30",
@@ -1693,7 +1762,9 @@
         "shibuya",
         "sunset"
       ],
-      "seasonRecommendation": "Year-round, sunset"
+      "seasonRecommendation": "Year-round, sunset",
+      "imageCredit": "Image: Wikimedia Commons",
+      "imageSourceURL": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3c/Shibuya_Scramble_Square_-_SHIBUYA_SKY_10.jpg/1280px-Shibuya_Scramble_Square_-_SHIBUYA_SKY_10.jpg"
     },
     {
       "id": "47",
@@ -1703,14 +1774,14 @@
       "descriptionRU": "Один из трёх великих ночных видов — город-песочные часы.",
       "category": "viewpoints",
       "rating": 4.8,
-      "latitude": 41.7586,
-      "longitude": 140.7028,
+      "latitude": 41.759112,
+      "longitude": 140.704222,
       "address": "Mt. Hakodate, Hokkaido",
       "addressJP": "北海道函館市函館山",
       "city": "Hakodate",
       "region": "Hokkaido",
       "imageURLs": [
-        "https://images.unsplash.com/photo-1570459027562-4a916cc6113f?w=800"
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/Mount-Hakodate_Night-view.jpg/1280px-Mount-Hakodate_Night-view.jpg"
       ],
       "price": "Ropeway ¥1,800",
       "hours": "10:00-22:00",
@@ -1727,7 +1798,9 @@
         "bay",
         "top 3"
       ],
-      "seasonRecommendation": "Year-round, winter best"
+      "seasonRecommendation": "Year-round, winter best",
+      "imageCredit": "Image: Wikimedia Commons",
+      "imageSourceURL": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/Mount-Hakodate_Night-view.jpg/1280px-Mount-Hakodate_Night-view.jpg"
     },
     {
       "id": "48",
@@ -1737,15 +1810,14 @@
       "descriptionRU": "Пятиярусная пагода с самым знаковым видом на Фудзи.",
       "category": "viewpoints",
       "rating": 4.7,
-      "latitude": 35.5012,
-      "longitude": 138.7985,
-      "address": "3353-1 Arakura, Fujiyoshida, Yamanashi",
-      "addressJP": "山梨県富士吉田市新倉3353-1",
+      "latitude": 35.501333,
+      "longitude": 138.801043,
+      "address": "Arakura Sengen Shrine, 2-4-1 Asama, Fujiyoshida, Yamanashi",
+      "addressJP": "山梨県富士吉田市浅間2-4-1 新倉富士浅間神社",
       "city": "Fujiyoshida",
       "region": "Chubu",
       "imageURLs": [
-        "https://images.unsplash.com/photo-1490806843957-31f4c9a91c65?w=800",
-        "https://images.unsplash.com/photo-1578271887552-5ac3a72752bc?w=800"
+        "https://upload.wikimedia.org/wikipedia/commons/1/1a/Chureito_Pagoda.jpg"
       ],
       "price": "Free",
       "hours": "24/7",
@@ -1763,7 +1835,9 @@
         "cherry blossom",
         "iconic"
       ],
-      "seasonRecommendation": "Spring, autumn, winter"
+      "seasonRecommendation": "Spring, autumn, winter",
+      "imageCredit": "Image: Wikimedia Commons",
+      "imageSourceURL": "https://upload.wikimedia.org/wikipedia/commons/1/1a/Chureito_Pagoda.jpg"
     },
     {
       "id": "49",
@@ -1773,14 +1847,14 @@
       "descriptionRU": "Смотровая над деревней ЮНЕСКО с крышами гассё-дзукури.",
       "category": "viewpoints",
       "rating": 4.6,
-      "latitude": 36.2597,
-      "longitude": 136.9066,
+      "latitude": 36.259692,
+      "longitude": 136.907242,
       "address": "Ogimachi, Shirakawa-mura, Gifu",
       "addressJP": "岐阜県大野郡白川村荻町",
       "city": "Shirakawa",
       "region": "Chubu",
       "imageURLs": [
-        "https://images.unsplash.com/photo-1528360983277-13d401cdc186?w=800"
+        "https://upload.wikimedia.org/wikipedia/commons/e/e6/Ogi_Shirakawa-g%C5%8D%2C_Gifu%2C_Japan.jpg"
       ],
       "price": "Free",
       "hours": "24/7",
@@ -1798,7 +1872,9 @@
         "snow",
         "iconic"
       ],
-      "seasonRecommendation": "Jan-Feb (light-up), year-round"
+      "seasonRecommendation": "Jan-Feb (light-up), year-round",
+      "imageCredit": "Image: Wikimedia Commons",
+      "imageSourceURL": "https://upload.wikimedia.org/wikipedia/commons/e/e6/Ogi_Shirakawa-g%C5%8D%2C_Gifu%2C_Japan.jpg"
     },
     {
       "id": "50",
@@ -1808,14 +1884,14 @@
       "descriptionRU": "Футуристическая парящая обсерватория между двумя башнями.",
       "category": "viewpoints",
       "rating": 4.4,
-      "latitude": 34.7053,
-      "longitude": 135.4903,
+      "latitude": 34.705278,
+      "longitude": 135.489722,
       "address": "1-1-88 Oyodonaka, Kita-ku, Osaka",
       "addressJP": "大阪市北区大淀中1-1-88",
       "city": "Osaka",
       "region": "Kansai",
       "imageURLs": [
-        "https://images.unsplash.com/photo-1590559899731-a382839e5549?w=800"
+        "https://upload.wikimedia.org/wikipedia/commons/f/f9/2018_Umeda_Sky_Building.jpg"
       ],
       "price": "¥1,500",
       "hours": "9:30-22:30",
@@ -1833,7 +1909,909 @@
         "osaka",
         "night"
       ],
-      "seasonRecommendation": "Year-round, sunset and night"
+      "seasonRecommendation": "Year-round, sunset and night",
+      "imageCredit": "Image: Wikimedia Commons",
+      "imageSourceURL": "https://upload.wikimedia.org/wikipedia/commons/f/f9/2018_Umeda_Sky_Building.jpg"
+    },
+    {
+      "id": "51",
+      "name": "Tokyo Tower",
+      "nameJP": "東京タワー",
+      "descriptionEN": "Classic red-and-white Tokyo landmark with observation decks and city views.",
+      "descriptionRU": "Классическая красно-белая башня Токио со смотровыми площадками и видом на город.",
+      "category": "viewpoints",
+      "rating": 4.5,
+      "latitude": 35.658611,
+      "longitude": 139.745556,
+      "address": "4-2-8 Shibakoen, Minato-ku, Tokyo",
+      "addressJP": "東京都港区芝公園4-2-8",
+      "city": "Tokyo",
+      "region": "Kanto",
+      "imageURLs": [
+        "https://upload.wikimedia.org/wikipedia/commons/5/58/Tokyo_Tower_2023.jpg"
+      ],
+      "price": "Check official website",
+      "hours": "Check official website",
+      "closedDays": null,
+      "website": "https://www.tokyotower.co.jp",
+      "phoneNumber": null,
+      "nearestStation": "Akabanebashi Station",
+      "walkFromStation": 5,
+      "tipsEN": "Go around sunset for daylight, blue hour, and night skyline in one visit.",
+      "tipsRU": "Приходите к закату: увидите город днём, в синий час и ночью.",
+      "tags": [
+        "tower",
+        "skyline",
+        "classic",
+        "tokyo"
+      ],
+      "seasonRecommendation": "Year-round",
+      "imageCredit": "Image: Wikimedia Commons",
+      "imageSourceURL": "https://upload.wikimedia.org/wikipedia/commons/5/58/Tokyo_Tower_2023.jpg"
+    },
+    {
+      "id": "52",
+      "name": "Roppongi Hills Mori Tower",
+      "nameJP": "六本木ヒルズ森タワー",
+      "descriptionEN": "High-rise complex with Tokyo City View and a strong skyline angle toward Tokyo Tower.",
+      "descriptionRU": "Небоскрёб с Tokyo City View и одним из лучших ракурсов на Tokyo Tower.",
+      "category": "viewpoints",
+      "rating": 4.5,
+      "latitude": 35.660556,
+      "longitude": 139.729167,
+      "address": "6-10-1 Roppongi, Minato-ku, Tokyo",
+      "addressJP": "東京都港区六本木6-10-1",
+      "city": "Tokyo",
+      "region": "Kanto",
+      "imageURLs": [
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Roppongi_Hills_Mori_Tower_Sky_Deck_P2187512.jpg/1280px-Roppongi_Hills_Mori_Tower_Sky_Deck_P2187512.jpg"
+      ],
+      "price": "Check official website",
+      "hours": "Check official website",
+      "closedDays": null,
+      "website": "https://www.roppongihills.com",
+      "phoneNumber": null,
+      "nearestStation": "Roppongi Station",
+      "walkFromStation": 3,
+      "tipsEN": "Check whether the rooftop Sky Deck is open before going.",
+      "tipsRU": "Перед визитом проверьте, открыта ли крыша Sky Deck.",
+      "tags": [
+        "observatory",
+        "roppongi",
+        "skyline",
+        "tower"
+      ],
+      "seasonRecommendation": "Clear winter evenings",
+      "imageCredit": "Image: Wikimedia Commons",
+      "imageSourceURL": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Roppongi_Hills_Mori_Tower_Sky_Deck_P2187512.jpg/1280px-Roppongi_Hills_Mori_Tower_Sky_Deck_P2187512.jpg"
+    },
+    {
+      "id": "53",
+      "name": "Shinjuku Gyoen National Garden",
+      "nameJP": "新宿御苑",
+      "descriptionEN": "Large landscaped garden blending Japanese, English, and French garden styles.",
+      "descriptionRU": "Большой парк-сад с японскими, английскими и французскими ландшафтами.",
+      "category": "nature",
+      "rating": 4.7,
+      "latitude": 35.685176,
+      "longitude": 139.710052,
+      "address": "11 Naitomachi, Shinjuku-ku, Tokyo",
+      "addressJP": "東京都新宿区内藤町11",
+      "city": "Tokyo",
+      "region": "Kanto",
+      "imageURLs": [
+        "https://upload.wikimedia.org/wikipedia/commons/9/9d/Shinjuku_Gyoen_National_Garden_-_sakura_3.JPG"
+      ],
+      "price": "Check official website",
+      "hours": "Check official website",
+      "closedDays": "Check official website",
+      "website": "https://fng.or.jp/shinjuku/",
+      "phoneNumber": null,
+      "nearestStation": "Shinjuku-gyoemmae Station",
+      "walkFromStation": 5,
+      "tipsEN": "Cherry blossom season is beautiful but crowded; weekdays are calmer.",
+      "tipsRU": "В сезон сакуры красиво, но многолюдно; в будни спокойнее.",
+      "tags": [
+        "garden",
+        "park",
+        "sakura",
+        "tokyo"
+      ],
+      "seasonRecommendation": "Spring and autumn",
+      "imageCredit": "Image: Wikimedia Commons",
+      "imageSourceURL": "https://upload.wikimedia.org/wikipedia/commons/9/9d/Shinjuku_Gyoen_National_Garden_-_sakura_3.JPG"
+    },
+    {
+      "id": "54",
+      "name": "Ueno Park",
+      "nameJP": "上野恩賜公園",
+      "descriptionEN": "Major Tokyo park with museums, ponds, shrines, and famous cherry blossoms.",
+      "descriptionRU": "Крупный парк Токио с музеями, прудами, святынями и известной сакурой.",
+      "category": "nature",
+      "rating": 4.5,
+      "latitude": 35.712222,
+      "longitude": 139.771111,
+      "address": "Uenokoen, Taito-ku, Tokyo",
+      "addressJP": "東京都台東区上野公園",
+      "city": "Tokyo",
+      "region": "Kanto",
+      "imageURLs": [
+        "https://upload.wikimedia.org/wikipedia/commons/1/18/Ueno_park.jpg"
+      ],
+      "price": "Free",
+      "hours": "Park open daily",
+      "closedDays": null,
+      "website": "https://www.kensetsu.metro.tokyo.lg.jp/jimusho/toubuk/ueno/",
+      "phoneNumber": null,
+      "nearestStation": "Ueno Station",
+      "walkFromStation": 2,
+      "tipsEN": "Pair it with Tokyo National Museum or Ameyoko market nearby.",
+      "tipsRU": "Совместите с Tokyo National Museum или рынком Ameyoko рядом.",
+      "tags": [
+        "park",
+        "museums",
+        "sakura",
+        "ueno"
+      ],
+      "seasonRecommendation": "Spring",
+      "imageCredit": "Image: Wikimedia Commons",
+      "imageSourceURL": "https://upload.wikimedia.org/wikipedia/commons/1/18/Ueno_park.jpg"
+    },
+    {
+      "id": "55",
+      "name": "Imperial Palace East Gardens",
+      "nameJP": "皇居東御苑",
+      "descriptionEN": "Gardens on the former Edo Castle grounds with stone walls, gates, and seasonal flowers.",
+      "descriptionRU": "Сады на территории бывшего замка Эдо с каменными стенами, воротами и сезонными цветами.",
+      "category": "culture",
+      "rating": 4.4,
+      "latitude": 35.685175,
+      "longitude": 139.7528,
+      "address": "1-1 Chiyoda, Chiyoda-ku, Tokyo",
+      "addressJP": "東京都千代田区千代田1-1",
+      "city": "Tokyo",
+      "region": "Kanto",
+      "imageURLs": [
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/2/26/Imperial_Palace_East_Garden_%40_Tokyo_%2811165579846%29.jpg/1280px-Imperial_Palace_East_Garden_%40_Tokyo_%2811165579846%29.jpg"
+      ],
+      "price": "Free",
+      "hours": "Check official website",
+      "closedDays": "Check official website",
+      "website": "https://www.kunaicho.go.jp/e-event/higashigyoen02.html",
+      "phoneNumber": null,
+      "nearestStation": "Otemachi Station",
+      "walkFromStation": 5,
+      "tipsEN": "Enter through Otemon Gate for the most direct route from Tokyo Station area.",
+      "tipsRU": "Идите через ворота Otemon — удобнее всего от района Tokyo Station.",
+      "tags": [
+        "palace",
+        "garden",
+        "edo",
+        "free"
+      ],
+      "seasonRecommendation": "Spring and autumn",
+      "imageCredit": "Image: Wikimedia Commons",
+      "imageSourceURL": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/26/Imperial_Palace_East_Garden_%40_Tokyo_%2811165579846%29.jpg/1280px-Imperial_Palace_East_Garden_%40_Tokyo_%2811165579846%29.jpg"
+    },
+    {
+      "id": "56",
+      "name": "Ginza",
+      "nameJP": "銀座",
+      "descriptionEN": "Tokyo's polished shopping district with department stores, boutiques, cafes, and galleries.",
+      "descriptionRU": "Элегантный торговый район Токио с универмагами, бутиками, кафе и галереями.",
+      "category": "shopping",
+      "rating": 4.5,
+      "latitude": 35.671217,
+      "longitude": 139.765007,
+      "address": "Ginza, Chuo-ku, Tokyo",
+      "addressJP": "東京都中央区銀座",
+      "city": "Tokyo",
+      "region": "Kanto",
+      "imageURLs": [
+        "https://upload.wikimedia.org/wikipedia/commons/5/5b/Ginza-WAKO_at_night.jpg"
+      ],
+      "price": "Free",
+      "hours": "Area open daily",
+      "closedDays": null,
+      "website": "https://www.ginza.jp",
+      "phoneNumber": null,
+      "nearestStation": "Ginza Station",
+      "walkFromStation": 1,
+      "tipsEN": "Weekend pedestrian paradise makes Chuo-dori easier to photograph.",
+      "tipsRU": "По выходным часть Chuo-dori становится пешеходной — удобно для фото.",
+      "tags": [
+        "shopping",
+        "luxury",
+        "department stores",
+        "tokyo"
+      ],
+      "seasonRecommendation": "Year-round",
+      "imageCredit": "Image: Wikimedia Commons",
+      "imageSourceURL": "https://upload.wikimedia.org/wikipedia/commons/5/5b/Ginza-WAKO_at_night.jpg"
+    },
+    {
+      "id": "57",
+      "name": "Yoyogi Park",
+      "nameJP": "代々木公園",
+      "descriptionEN": "Spacious urban park next to Harajuku and Meiji Shrine, popular for picnics and events.",
+      "descriptionRU": "Большой городской парк рядом с Харадзюку и Meiji Shrine, популярный для пикников и событий.",
+      "category": "nature",
+      "rating": 4.5,
+      "latitude": 35.671667,
+      "longitude": 139.694944,
+      "address": "2-1 Yoyogikamizonocho, Shibuya-ku, Tokyo",
+      "addressJP": "東京都渋谷区代々木神園町2-1",
+      "city": "Tokyo",
+      "region": "Kanto",
+      "imageURLs": [
+        "https://upload.wikimedia.org/wikipedia/commons/c/c9/Tokyo_%E6%9D%B1%E4%BA%AC_%2851335433586%29.jpg"
+      ],
+      "price": "Free",
+      "hours": "Park open daily",
+      "closedDays": null,
+      "website": "https://www.tokyo-park.or.jp/park/yoyogi/",
+      "phoneNumber": null,
+      "nearestStation": "Harajuku Station",
+      "walkFromStation": 3,
+      "tipsEN": "Good rest stop between Shibuya, Harajuku, and Meiji Shrine.",
+      "tipsRU": "Удобная передышка между Сибуей, Харадзюку и Meiji Shrine.",
+      "tags": [
+        "park",
+        "harajuku",
+        "picnic",
+        "free"
+      ],
+      "seasonRecommendation": "Spring and autumn",
+      "imageCredit": "Image: Wikimedia Commons",
+      "imageSourceURL": "https://upload.wikimedia.org/wikipedia/commons/c/c9/Tokyo_%E6%9D%B1%E4%BA%AC_%2851335433586%29.jpg"
+    },
+    {
+      "id": "58",
+      "name": "Odaiba",
+      "nameJP": "お台場",
+      "descriptionEN": "Waterfront entertainment district with bay views, shopping malls, museums, and night scenery.",
+      "descriptionRU": "Район развлечений у залива с видами, торговыми центрами, музеями и вечерней атмосферой.",
+      "category": "entertainment",
+      "rating": 4.4,
+      "latitude": 35.63,
+      "longitude": 139.775,
+      "address": "Daiba, Minato-ku, Tokyo",
+      "addressJP": "東京都港区台場",
+      "city": "Tokyo",
+      "region": "Kanto",
+      "imageURLs": [
+        "https://upload.wikimedia.org/wikipedia/commons/4/4a/Odaiba_close_up_-_2025_Jan_14_01-27PM.jpeg"
+      ],
+      "price": "Free area, attractions vary",
+      "hours": "Area open daily",
+      "closedDays": null,
+      "website": "https://www.gotokyo.org/en/destinations/southern-tokyo/odaiba/",
+      "phoneNumber": null,
+      "nearestStation": "Daiba Station",
+      "walkFromStation": 2,
+      "tipsEN": "Ride Yurikamome in the evening for Rainbow Bridge views.",
+      "tipsRU": "Проедьтесь на Yurikamome вечером ради вида на Rainbow Bridge.",
+      "tags": [
+        "bay",
+        "shopping",
+        "entertainment",
+        "night"
+      ],
+      "seasonRecommendation": "Year-round, evening",
+      "imageCredit": "Image: Wikimedia Commons",
+      "imageSourceURL": "https://upload.wikimedia.org/wikipedia/commons/4/4a/Odaiba_close_up_-_2025_Jan_14_01-27PM.jpeg"
+    },
+    {
+      "id": "59",
+      "name": "Osaka Aquarium Kaiyukan",
+      "nameJP": "海遊館",
+      "descriptionEN": "Large aquarium in Osaka's Tempozan area, known for its Pacific Ocean tank.",
+      "descriptionRU": "Большой аквариум в районе Темпозан в Осаке, известный огромным резервуаром Pacific Ocean.",
+      "category": "entertainment",
+      "rating": 4.6,
+      "latitude": 34.654472,
+      "longitude": 135.428889,
+      "address": "1-1-10 Kaigandori, Minato-ku, Osaka",
+      "addressJP": "大阪市港区海岸通1-1-10",
+      "city": "Osaka",
+      "region": "Kansai",
+      "imageURLs": [
+        "https://upload.wikimedia.org/wikipedia/commons/f/f4/Kaiy%C5%ABkan.jpg"
+      ],
+      "price": "Check official website",
+      "hours": "Check official website",
+      "closedDays": null,
+      "website": "https://www.kaiyukan.com",
+      "phoneNumber": null,
+      "nearestStation": "Osakako Station",
+      "walkFromStation": 5,
+      "tipsEN": "Reserve tickets ahead on weekends and holidays.",
+      "tipsRU": "На выходные и праздники лучше бронировать билеты заранее.",
+      "tags": [
+        "aquarium",
+        "osaka",
+        "family",
+        "indoor"
+      ],
+      "seasonRecommendation": "Rainy days and summer",
+      "imageCredit": "Image: Wikimedia Commons",
+      "imageSourceURL": "https://upload.wikimedia.org/wikipedia/commons/f/f4/Kaiy%C5%ABkan.jpg"
+    },
+    {
+      "id": "60",
+      "name": "Kuromon Ichiba Market",
+      "nameJP": "黒門市場",
+      "descriptionEN": "Central Osaka food market with seafood, wagyu skewers, fruit, sweets, and casual stalls.",
+      "descriptionRU": "Центральный рынок Осаки с морепродуктами, вагю на шпажках, фруктами, сладостями и лавками.",
+      "category": "food",
+      "rating": 4.3,
+      "latitude": 34.66535,
+      "longitude": 135.50665,
+      "address": "1-15-6 Nipponbashi, Chuo-ku, Osaka",
+      "addressJP": "大阪市中央区日本橋1-15-6",
+      "city": "Osaka",
+      "region": "Kansai",
+      "imageURLs": [
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f4/Kuromon-ichiba_in_201408.JPG/1280px-Kuromon-ichiba_in_201408.JPG"
+      ],
+      "price": "Free entry, food varies",
+      "hours": "Most shops daytime",
+      "closedDays": "Varies by shop",
+      "website": "https://kuromon.com",
+      "phoneNumber": null,
+      "nearestStation": "Nippombashi Station",
+      "walkFromStation": 2,
+      "tipsEN": "Go hungry and bring cash; many stalls are best before lunch.",
+      "tipsRU": "Приходите голодными и с наличными; многие лавки лучше до обеда.",
+      "tags": [
+        "market",
+        "street food",
+        "seafood",
+        "osaka"
+      ],
+      "seasonRecommendation": "Year-round",
+      "imageCredit": "Image: Wikimedia Commons",
+      "imageSourceURL": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f4/Kuromon-ichiba_in_201408.JPG/1280px-Kuromon-ichiba_in_201408.JPG"
+    },
+    {
+      "id": "61",
+      "name": "Namba Parks",
+      "nameJP": "なんばパークス",
+      "descriptionEN": "Shopping and dining complex with a layered rooftop garden above Namba.",
+      "descriptionRU": "Торгово-ресторанный комплекс с многоуровневым садом на крыше в Намбе.",
+      "category": "shopping",
+      "rating": 4.3,
+      "latitude": 34.66147,
+      "longitude": 135.5018,
+      "address": "2-10-70 Nanbanaka, Naniwa-ku, Osaka",
+      "addressJP": "大阪市浪速区難波中2-10-70",
+      "city": "Osaka",
+      "region": "Kansai",
+      "imageURLs": [
+        "https://upload.wikimedia.org/wikipedia/commons/0/0a/150328_Namba_Parks_Osaka_Japan01bs3.jpg"
+      ],
+      "price": "Free entry",
+      "hours": "Check official website",
+      "closedDays": null,
+      "website": "https://nambaparks.com",
+      "phoneNumber": null,
+      "nearestStation": "Namba Station",
+      "walkFromStation": 1,
+      "tipsEN": "Use the rooftop garden as a calm break from busy Namba.",
+      "tipsRU": "Сад на крыше — спокойная пауза от шумной Намбы.",
+      "tags": [
+        "shopping",
+        "garden",
+        "namba",
+        "osaka"
+      ],
+      "seasonRecommendation": "Year-round",
+      "imageCredit": "Image: Wikimedia Commons",
+      "imageSourceURL": "https://upload.wikimedia.org/wikipedia/commons/0/0a/150328_Namba_Parks_Osaka_Japan01bs3.jpg"
+    },
+    {
+      "id": "62",
+      "name": "Gion",
+      "nameJP": "祇園",
+      "descriptionEN": "Kyoto's historic entertainment district with traditional streets, teahouses, and evening atmosphere.",
+      "descriptionRU": "Исторический район Киото с традиционными улицами, чайными домами и вечерней атмосферой.",
+      "category": "culture",
+      "rating": 4.6,
+      "latitude": 35.003496,
+      "longitude": 135.775051,
+      "address": "Gionmachi, Higashiyama-ku, Kyoto",
+      "addressJP": "京都市東山区祇園町",
+      "city": "Kyoto",
+      "region": "Kansai",
+      "imageURLs": [
+        "https://upload.wikimedia.org/wikipedia/commons/2/23/150124_Gion_Kyoto_Japan01s3.jpg"
+      ],
+      "price": "Free area",
+      "hours": "Area open daily",
+      "closedDays": null,
+      "website": "https://kyoto.travel/en/",
+      "phoneNumber": null,
+      "nearestStation": "Gion-shijo Station",
+      "walkFromStation": 3,
+      "tipsEN": "Respect private streets and photography rules around geiko and maiko areas.",
+      "tipsRU": "Соблюдайте правила частных улиц и запреты на фото в районах гейко и майко.",
+      "tags": [
+        "historic",
+        "kyoto",
+        "teahouses",
+        "evening"
+      ],
+      "seasonRecommendation": "Year-round, evening",
+      "imageCredit": "Image: Wikimedia Commons",
+      "imageSourceURL": "https://upload.wikimedia.org/wikipedia/commons/2/23/150124_Gion_Kyoto_Japan01s3.jpg"
+    },
+    {
+      "id": "63",
+      "name": "Philosopher's Path",
+      "nameJP": "哲学の道",
+      "descriptionEN": "Canal-side walking path in Kyoto, famous for cherry blossoms and quiet temple hopping.",
+      "descriptionRU": "Пешеходная дорожка вдоль канала в Киото, известная сакурой и спокойными храмами рядом.",
+      "category": "nature",
+      "rating": 4.5,
+      "latitude": 35.025128,
+      "longitude": 135.796167,
+      "address": "Sakyo-ku, Kyoto",
+      "addressJP": "京都市左京区",
+      "city": "Kyoto",
+      "region": "Kansai",
+      "imageURLs": [
+        "https://upload.wikimedia.org/wikipedia/commons/9/92/Japan_Kyoto_philosophers_walk_DSC00297.jpg"
+      ],
+      "price": "Free",
+      "hours": "24/7",
+      "closedDays": null,
+      "website": "https://kyoto.travel/en/",
+      "phoneNumber": null,
+      "nearestStation": "Keage Station",
+      "walkFromStation": 20,
+      "tipsEN": "Start near Ginkaku-ji and walk south toward Nanzen-ji.",
+      "tipsRU": "Начните у Ginkaku-ji и идите на юг к Nanzen-ji.",
+      "tags": [
+        "walk",
+        "canal",
+        "sakura",
+        "kyoto"
+      ],
+      "seasonRecommendation": "Spring and autumn",
+      "imageCredit": "Image: Wikimedia Commons",
+      "imageSourceURL": "https://upload.wikimedia.org/wikipedia/commons/9/92/Japan_Kyoto_philosophers_walk_DSC00297.jpg"
+    },
+    {
+      "id": "64",
+      "name": "Nanzen-ji",
+      "nameJP": "南禅寺",
+      "descriptionEN": "Important Zen temple complex with a grand gate, gardens, and a brick aqueduct.",
+      "descriptionRU": "Важный дзен-храмовый комплекс с большими воротами, садами и кирпичным акведуком.",
+      "category": "temples",
+      "rating": 4.6,
+      "latitude": 35.011983,
+      "longitude": 135.794389,
+      "address": "86 Nanzenji Fukuchicho, Sakyo-ku, Kyoto",
+      "addressJP": "京都市左京区南禅寺福地町86",
+      "city": "Kyoto",
+      "region": "Kansai",
+      "imageURLs": [
+        "https://upload.wikimedia.org/wikipedia/commons/2/2c/251213_Nanzen-ji_Kyoto_Japan01s3.jpg"
+      ],
+      "price": "Grounds free, sub-temples vary",
+      "hours": "Check official website",
+      "closedDays": null,
+      "website": "https://www.nanzenji.or.jp",
+      "phoneNumber": null,
+      "nearestStation": "Keage Station",
+      "walkFromStation": 10,
+      "tipsEN": "The aqueduct area is especially photogenic after rain.",
+      "tipsRU": "Зона акведука особенно фотогенична после дождя.",
+      "tags": [
+        "zen",
+        "aqueduct",
+        "garden",
+        "kyoto"
+      ],
+      "seasonRecommendation": "Autumn",
+      "imageCredit": "Image: Wikimedia Commons",
+      "imageSourceURL": "https://upload.wikimedia.org/wikipedia/commons/2/2c/251213_Nanzen-ji_Kyoto_Japan01s3.jpg"
+    },
+    {
+      "id": "65",
+      "name": "Kobe Port Tower",
+      "nameJP": "神戸ポートタワー",
+      "descriptionEN": "Distinctive red lattice tower on Kobe waterfront with harbor and city views.",
+      "descriptionRU": "Красная башня на набережной Кобе с видом на гавань и город.",
+      "category": "viewpoints",
+      "rating": 4.3,
+      "latitude": 34.682639,
+      "longitude": 135.186694,
+      "address": "5-5 Hatobacho, Chuo-ku, Kobe",
+      "addressJP": "神戸市中央区波止場町5-5",
+      "city": "Kobe",
+      "region": "Kansai",
+      "imageURLs": [
+        "https://upload.wikimedia.org/wikipedia/commons/7/7a/20190901_Kobe_Port_Tower-1.jpg"
+      ],
+      "price": "Check official website",
+      "hours": "Check official website",
+      "closedDays": null,
+      "website": "https://www.kobe-port-tower.com",
+      "phoneNumber": null,
+      "nearestStation": "Minatomotomachi Station",
+      "walkFromStation": 5,
+      "tipsEN": "Visit after sunset and walk Meriken Park afterward.",
+      "tipsRU": "Приходите после заката и прогуляйтесь по Meriken Park.",
+      "tags": [
+        "tower",
+        "harbor",
+        "kobe",
+        "night"
+      ],
+      "seasonRecommendation": "Year-round, evening",
+      "imageCredit": "Image: Wikimedia Commons",
+      "imageSourceURL": "https://upload.wikimedia.org/wikipedia/commons/7/7a/20190901_Kobe_Port_Tower-1.jpg"
+    },
+    {
+      "id": "66",
+      "name": "Arima Onsen",
+      "nameJP": "有馬温泉",
+      "descriptionEN": "Historic hot spring town in the mountains behind Kobe, known for golden and silver waters.",
+      "descriptionRU": "Исторический онсэн-городок в горах за Кобе, известный золотыми и серебряными источниками.",
+      "category": "culture",
+      "rating": 4.5,
+      "latitude": 34.798056,
+      "longitude": 135.2475,
+      "address": "Arimacho, Kita-ku, Kobe",
+      "addressJP": "神戸市北区有馬町",
+      "city": "Kobe",
+      "region": "Kansai",
+      "imageURLs": [
+        "https://upload.wikimedia.org/wikipedia/commons/2/2c/170811_Rokko-Arima_Ropeway_Kobe_Japan00n.jpg"
+      ],
+      "price": "Baths and ryokan vary",
+      "hours": "Varies by facility",
+      "closedDays": "Varies by facility",
+      "website": "https://www.arima-onsen.com",
+      "phoneNumber": null,
+      "nearestStation": "Arima Onsen Station",
+      "walkFromStation": 3,
+      "tipsEN": "Book a day bath or ryokan early during autumn foliage season.",
+      "tipsRU": "В сезон осенних листьев бронируйте дневной онсэн или рёкан заранее.",
+      "tags": [
+        "onsen",
+        "hot spring",
+        "kobe",
+        "relax"
+      ],
+      "seasonRecommendation": "Autumn and winter",
+      "imageCredit": "Image: Wikimedia Commons",
+      "imageSourceURL": "https://upload.wikimedia.org/wikipedia/commons/2/2c/170811_Rokko-Arima_Ropeway_Kobe_Japan00n.jpg"
+    },
+    {
+      "id": "67",
+      "name": "Atomic Bomb Dome",
+      "nameJP": "原爆ドーム",
+      "descriptionEN": "UNESCO-listed memorial ruin at Hiroshima Peace Memorial Park.",
+      "descriptionRU": "Мемориальные руины ЮНЕСКО в Hiroshima Peace Memorial Park.",
+      "category": "culture",
+      "rating": 4.7,
+      "latitude": 34.395483,
+      "longitude": 132.453592,
+      "address": "1-10 Otemachi, Naka-ku, Hiroshima",
+      "addressJP": "広島市中区大手町1-10",
+      "city": "Hiroshima",
+      "region": "Chugoku",
+      "imageURLs": [
+        "https://upload.wikimedia.org/wikipedia/commons/7/77/Genbaku_Dome04-r.JPG"
+      ],
+      "price": "Free",
+      "hours": "24/7 exterior",
+      "closedDays": null,
+      "website": "https://hpmmuseum.jp",
+      "phoneNumber": null,
+      "nearestStation": "Genbaku Dome-mae Station",
+      "walkFromStation": 1,
+      "tipsEN": "Visit together with the Peace Memorial Museum for full context.",
+      "tipsRU": "Совместите с Peace Memorial Museum, чтобы понять контекст.",
+      "tags": [
+        "UNESCO",
+        "memorial",
+        "hiroshima",
+        "history"
+      ],
+      "seasonRecommendation": "Year-round",
+      "imageCredit": "Image: Wikimedia Commons",
+      "imageSourceURL": "https://upload.wikimedia.org/wikipedia/commons/7/77/Genbaku_Dome04-r.JPG"
+    },
+    {
+      "id": "68",
+      "name": "Kenroku-en",
+      "nameJP": "兼六園",
+      "descriptionEN": "One of Japan's most celebrated landscape gardens, beside Kanazawa Castle.",
+      "descriptionRU": "Один из самых знаменитых садов Японии рядом с замком Канадзава.",
+      "category": "nature",
+      "rating": 4.6,
+      "latitude": 36.561944,
+      "longitude": 136.6625,
+      "address": "1 Kenrokumachi, Kanazawa, Ishikawa",
+      "addressJP": "石川県金沢市兼六町1",
+      "city": "Kanazawa",
+      "region": "Chubu",
+      "imageURLs": [
+        "https://upload.wikimedia.org/wikipedia/commons/3/31/Stone_lantern_Kenrokuen.jpg"
+      ],
+      "price": "Check official website",
+      "hours": "Check official website",
+      "closedDays": null,
+      "website": "https://www.pref.ishikawa.jp/siro-niwa/kenrokuen/e/",
+      "phoneNumber": null,
+      "nearestStation": "Kanazawa Station + Bus",
+      "walkFromStation": 0,
+      "tipsEN": "Winter yukitsuri ropes and fresh snow are iconic.",
+      "tipsRU": "Зимние верёвки юкицури и свежий снег — культовый вид.",
+      "tags": [
+        "garden",
+        "kanazawa",
+        "landscape",
+        "winter"
+      ],
+      "seasonRecommendation": "Winter, spring, autumn",
+      "imageCredit": "Image: Wikimedia Commons",
+      "imageSourceURL": "https://upload.wikimedia.org/wikipedia/commons/3/31/Stone_lantern_Kenrokuen.jpg"
+    },
+    {
+      "id": "69",
+      "name": "Kanazawa Castle Park",
+      "nameJP": "金沢城公園",
+      "descriptionEN": "Reconstructed castle grounds with gates, walls, lawns, and easy access to Kenroku-en.",
+      "descriptionRU": "Территория восстановленного замка с воротами, стенами, газонами и быстрым проходом к Kenroku-en.",
+      "category": "culture",
+      "rating": 4.4,
+      "latitude": 36.5649,
+      "longitude": 136.6596,
+      "address": "1-1 Marunouchi, Kanazawa, Ishikawa",
+      "addressJP": "石川県金沢市丸の内1-1",
+      "city": "Kanazawa",
+      "region": "Chubu",
+      "imageURLs": [
+        "https://upload.wikimedia.org/wikipedia/commons/8/88/Kanazawa-M-5937.jpg"
+      ],
+      "price": "Grounds free, buildings vary",
+      "hours": "Check official website",
+      "closedDays": null,
+      "website": "https://www.pref.ishikawa.jp/siro-niwa/kanazawajou/e/",
+      "phoneNumber": null,
+      "nearestStation": "Kanazawa Station + Bus",
+      "walkFromStation": 0,
+      "tipsEN": "Combine with Kenroku-en and Higashi Chaya district in one day.",
+      "tipsRU": "Совместите с Kenroku-en и районом Higashi Chaya за один день.",
+      "tags": [
+        "castle",
+        "kanazawa",
+        "history",
+        "park"
+      ],
+      "seasonRecommendation": "Spring and autumn",
+      "imageCredit": "Image: Wikimedia Commons",
+      "imageSourceURL": "https://upload.wikimedia.org/wikipedia/commons/8/88/Kanazawa-M-5937.jpg"
+    },
+    {
+      "id": "70",
+      "name": "Matsumoto Castle",
+      "nameJP": "松本城",
+      "descriptionEN": "Original black-and-white castle keep backed by the Japanese Alps.",
+      "descriptionRU": "Оригинальная чёрно-белая башня замка на фоне Японских Альп.",
+      "category": "culture",
+      "rating": 4.7,
+      "latitude": 36.238889,
+      "longitude": 137.969167,
+      "address": "4-1 Marunouchi, Matsumoto, Nagano",
+      "addressJP": "長野県松本市丸の内4-1",
+      "city": "Matsumoto",
+      "region": "Chubu",
+      "imageURLs": [
+        "https://upload.wikimedia.org/wikipedia/commons/e/e3/Matsumoto_Castle_Keep_Tower.jpg"
+      ],
+      "price": "Check official website",
+      "hours": "Check official website",
+      "closedDays": null,
+      "website": "https://www.matsumoto-castle.jp",
+      "phoneNumber": null,
+      "nearestStation": "Matsumoto Station",
+      "walkFromStation": 15,
+      "tipsEN": "Interior stairs are steep; travel light if you plan to enter the keep.",
+      "tipsRU": "Внутри крутые лестницы; заходите без лишних вещей.",
+      "tags": [
+        "castle",
+        "nagano",
+        "original keep",
+        "alps"
+      ],
+      "seasonRecommendation": "Spring and winter",
+      "imageCredit": "Image: Wikimedia Commons",
+      "imageSourceURL": "https://upload.wikimedia.org/wikipedia/commons/e/e3/Matsumoto_Castle_Keep_Tower.jpg"
+    },
+    {
+      "id": "71",
+      "name": "Nagoya Castle",
+      "nameJP": "名古屋城",
+      "descriptionEN": "Historic castle site famous for golden shachihoko roof ornaments and palace interiors.",
+      "descriptionRU": "Исторический замок, известный золотыми сятихоко на крыше и дворцовыми интерьерами.",
+      "category": "culture",
+      "rating": 4.3,
+      "latitude": 35.185556,
+      "longitude": 136.898611,
+      "address": "1-1 Honmaru, Naka-ku, Nagoya",
+      "addressJP": "名古屋市中区本丸1-1",
+      "city": "Nagoya",
+      "region": "Chubu",
+      "imageURLs": [
+        "https://upload.wikimedia.org/wikipedia/commons/5/56/Nagoya_Castle_7.jpg"
+      ],
+      "price": "Check official website",
+      "hours": "Check official website",
+      "closedDays": null,
+      "website": "https://www.nagoyajo.city.nagoya.jp",
+      "phoneNumber": null,
+      "nearestStation": "Nagoyajo Station",
+      "walkFromStation": 5,
+      "tipsEN": "Check restoration status before visiting; access can change by area.",
+      "tipsRU": "Проверьте статус реставрации перед визитом: доступ к зонам меняется.",
+      "tags": [
+        "castle",
+        "nagoya",
+        "history",
+        "palace"
+      ],
+      "seasonRecommendation": "Spring",
+      "imageCredit": "Image: Wikimedia Commons",
+      "imageSourceURL": "https://upload.wikimedia.org/wikipedia/commons/5/56/Nagoya_Castle_7.jpg"
+    },
+    {
+      "id": "72",
+      "name": "Kumamoto Castle",
+      "nameJP": "熊本城",
+      "descriptionEN": "Powerful hilltop castle complex and symbol of Kumamoto, partly restored after earthquake damage.",
+      "descriptionRU": "Мощный замковый комплекс и символ Кумамото, частично восстановленный после землетрясения.",
+      "category": "culture",
+      "rating": 4.6,
+      "latitude": 32.806063,
+      "longitude": 130.705972,
+      "address": "1-1 Honmaru, Chuo-ku, Kumamoto",
+      "addressJP": "熊本市中央区本丸1-1",
+      "city": "Kumamoto",
+      "region": "Kyushu",
+      "imageURLs": [
+        "https://upload.wikimedia.org/wikipedia/commons/f/ff/Kumamoto_Castle_Keep_Tower_20221022-3.jpg"
+      ],
+      "price": "Check official website",
+      "hours": "Check official website",
+      "closedDays": null,
+      "website": "https://castle.kumamoto-guide.jp",
+      "phoneNumber": null,
+      "nearestStation": "Kumamotojo-shiyakusho-mae Station",
+      "walkFromStation": 10,
+      "tipsEN": "Follow the official elevated walkway route for the clearest restoration views.",
+      "tipsRU": "Идите по официальному надземному маршруту — лучше видно восстановление.",
+      "tags": [
+        "castle",
+        "kumamoto",
+        "history",
+        "kyushu"
+      ],
+      "seasonRecommendation": "Spring",
+      "imageCredit": "Image: Wikimedia Commons",
+      "imageSourceURL": "https://upload.wikimedia.org/wikipedia/commons/f/ff/Kumamoto_Castle_Keep_Tower_20221022-3.jpg"
+    },
+    {
+      "id": "73",
+      "name": "Sakurajima",
+      "nameJP": "桜島",
+      "descriptionEN": "Active volcano across Kagoshima Bay with viewpoints, lava fields, and ash-covered landscapes.",
+      "descriptionRU": "Активный вулкан через залив от Кагосимы со смотровыми, лавовыми полями и пепельными пейзажами.",
+      "category": "nature",
+      "rating": 4.6,
+      "latitude": 31.580556,
+      "longitude": 130.658056,
+      "address": "Sakurajima, Kagoshima",
+      "addressJP": "鹿児島県鹿児島市桜島",
+      "city": "Kagoshima",
+      "region": "Kyushu",
+      "imageURLs": [
+        "https://upload.wikimedia.org/wikipedia/commons/5/5c/Sakurajima55.jpg"
+      ],
+      "price": "Ferry and facilities vary",
+      "hours": "Area open daily",
+      "closedDays": null,
+      "website": "https://www.kagoshima-kankou.com",
+      "phoneNumber": null,
+      "nearestStation": "Kagoshima Port + Ferry",
+      "walkFromStation": 0,
+      "tipsEN": "Check volcanic activity alerts and wind direction before visiting.",
+      "tipsRU": "Проверьте предупреждения о вулкане и направление ветра перед поездкой.",
+      "tags": [
+        "volcano",
+        "kagoshima",
+        "nature",
+        "ferry"
+      ],
+      "seasonRecommendation": "Clear days",
+      "imageCredit": "Image: Wikimedia Commons",
+      "imageSourceURL": "https://upload.wikimedia.org/wikipedia/commons/5/5c/Sakurajima55.jpg"
+    },
+    {
+      "id": "74",
+      "name": "Biei Blue Pond",
+      "nameJP": "白金青い池",
+      "descriptionEN": "Surreal blue pond near Biei with pale tree trunks and changing seasonal colors.",
+      "descriptionRU": "Необычный голубой пруд рядом с Биэй с бледными стволами деревьев и сезонными оттенками.",
+      "category": "nature",
+      "rating": 4.4,
+      "latitude": 43.49347,
+      "longitude": 142.61455,
+      "address": "Shirogane, Biei, Hokkaido",
+      "addressJP": "北海道上川郡美瑛町白金",
+      "city": "Biei",
+      "region": "Hokkaido",
+      "imageURLs": [
+        "https://upload.wikimedia.org/wikipedia/commons/d/d4/Biei_Blue-pond.jpg"
+      ],
+      "price": "Parking may require fee",
+      "hours": "Area open daily",
+      "closedDays": null,
+      "website": "https://www.biei-hokkaido.jp",
+      "phoneNumber": null,
+      "nearestStation": "Biei Station + Bus",
+      "walkFromStation": 0,
+      "tipsEN": "Colors depend on weather and light; morning often looks calmer.",
+      "tipsRU": "Цвет зависит от погоды и света; утром обычно спокойнее.",
+      "tags": [
+        "pond",
+        "hokkaido",
+        "blue",
+        "photography"
+      ],
+      "seasonRecommendation": "Summer and winter illumination",
+      "imageCredit": "Image: Wikimedia Commons",
+      "imageSourceURL": "https://upload.wikimedia.org/wikipedia/commons/d/d4/Biei_Blue-pond.jpg"
+    },
+    {
+      "id": "75",
+      "name": "Sapporo Clock Tower",
+      "nameJP": "札幌市時計台",
+      "descriptionEN": "Historic wooden clock tower and one of central Sapporo's best-known landmarks.",
+      "descriptionRU": "Историческая деревянная часовая башня и один из известных символов центра Саппоро.",
+      "category": "culture",
+      "rating": 4.0,
+      "latitude": 43.062617,
+      "longitude": 141.353681,
+      "address": "2 Chome Kita 1 Jonishi, Chuo-ku, Sapporo",
+      "addressJP": "札幌市中央区北1条西2丁目",
+      "city": "Sapporo",
+      "region": "Hokkaido",
+      "imageURLs": [
+        "https://upload.wikimedia.org/wikipedia/commons/4/42/Sapporo-Clock-Tower-2018.jpg"
+      ],
+      "price": "Check official website",
+      "hours": "Check official website",
+      "closedDays": null,
+      "website": "https://www.sapporoshi-tokeidai.jp",
+      "phoneNumber": null,
+      "nearestStation": "Odori Station",
+      "walkFromStation": 5,
+      "tipsEN": "Quick stop while walking between Odori Park and Sapporo Station.",
+      "tipsRU": "Короткая остановка по пути между Odori Park и Sapporo Station.",
+      "tags": [
+        "sapporo",
+        "historic",
+        "landmark",
+        "clock tower"
+      ],
+      "seasonRecommendation": "Year-round",
+      "imageCredit": "Image: Wikimedia Commons",
+      "imageSourceURL": "https://upload.wikimedia.org/wikipedia/commons/4/42/Sapporo-Clock-Tower-2018.jpg"
     }
   ]
 }

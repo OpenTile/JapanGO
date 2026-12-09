@@ -12,8 +12,8 @@ import Combine
 final class ExploreViewModel: ObservableObject {
 
     @Published var places: [Place] = []
-    @Published var categoryInfo: [CategoryInfo] = []
     @Published var isLoading: Bool = false
+    @Published private(set) var loadError: String?
     @Published var selectedCategory: PlaceCategory? = nil
     @Published var searchText = ""
 
@@ -41,15 +41,19 @@ final class ExploreViewModel: ObservableObject {
     }
 
     func fetchPlaces() async {
+        guard !isLoading else { return }
         isLoading = true
+        loadError = nil
+        defer { isLoading = false }
 
         do {
-            let placeData = try await service.getPlaces()
-            places = placeData.places
-            categoryInfo = placeData.categories
+            let loadedPlaces = try await service.getPlaces()
+            try Task.checkCancellation()
+            places = loadedPlaces
         } catch {
-            print("Error")
+            if !Task.isCancelled {
+                loadError = "Couldn’t load places."
+            }
         }
-        isLoading = false
     }
 }
